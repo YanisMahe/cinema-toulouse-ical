@@ -1,0 +1,532 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Marine Atlan\n\nUn groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre\, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR324CZ#showsession?id=emsx094700093124&ps=ticketingcine
+DURATION:PT2H25M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T164500Z
+SUMMARY:La Gradiva (VOST)
+UID:0deb2e3e-47e6-4f64-9f60-596ea2c2ff2f@0deb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : BARON Tommy\, HERMET Maxime\, WANG Xin\, DEGOVE Lola\n\n\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRDL9FN#showsession?id=emsx094700093440&ps=ticketingcine
+DURATION:PT2H
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T150000Z
+SUMMARY:COMPETITION NATIONALE 1 ASSOCIATION SEQUENCE 2026 (VOST)
+UID:20435518-cc29-4645-8f93-d7b46a4e6f9b@2043.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700093480&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T174500Z
+SUMMARY:Fatherland (VOST)
+UID:dc49739c-bf9a-41a9-8886-5b84e98fcae6@dc49.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700092669&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T154500Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:36b953b9-d3a6-492e-9387-86a59b1f574d@36b9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : SOARES Daniel\, GUIGNARD Yohan\, GEORIS Mathieu\, HANOSSET Theo\, LAPLACE Aurelien\, CHEVALLIER Benjamin\, LHOMME Tristan\n\n\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRNKGKS#showsession?id=emsx094700093444&ps=ticketingcine
+DURATION:PT2H
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T130000Z
+SUMMARY:COMPETITION NATIONALE 3 ASSOCIATION SEQUENCE 2026 (VOST)
+UID:55345dc3-9734-4e7c-9b5c-f6dc326f3b13@5534.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Alain Cavalier\n\nCeci est l’histoire d’un filmeur. Alain Cavalier\, toujours accompagné de sa caméra continue de filmer passionnément la vie\, apprenant encore sur lui et surtout sur les autres.  Cependant il prend de l’âge et voit sa vitesse\, sa fraîcheur\, son audace\, sa légèreté baisser.  La gorge un peu serrée mais en riant\, il tient un journal filmé de son adieu au cinéma.  Cela sera son dernier film.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRVOCV6#showsession?id=emsx094700093121&ps=ticketingcine
+DURATION:PT1H25M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T121500Z
+SUMMARY:Merci d'être venu (VOST)
+UID:b0f4e646-88d9-4c8c-a69f-d321fb02c901@b0f4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : AVILA Marolyn\, FERNANDEZ Maria Antonieta\, MANGIACOTTI Tommaso\, MELIO Constanza\, YI LEE Kuang\, FRANCIA Tristan\, VON DOHREN Lena\, BAILLY Fet Na\, WALF Elena\n\n\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR0N2ET#showsession?id=emsx094700093445&ps=ticketingcine
+DURATION:PT2H
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T100000Z
+SUMMARY:COMPETITION TRES JEUNE PUBLIC 3 6 ANS SEQUENCE 2026 (VOST)
+UID:a8b50e41-32e6-47e3-b9e3-af8c0ffd810c@a8b5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Adrian Chiarella\n\nDeux adolescents maudits par les étoiles doivent échapper à une entité violente qui prend la forme de la personne qu’ils désirent le plus — l’un l’autre.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRQ13HU#showsession?id=emsx094700092927&ps=ticketingcine
+DURATION:PT1H28M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261217T200000Z
+SUMMARY:Leviticus (VOST)
+UID:a97f5fbc-747a-4638-bd9a-12de985b8cae@a97f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Rafiki Fariala\n\nBangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés\, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac\, tout en évitant les milices qui font régner la terreur dans la ville. Un jour\, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR3CNW1#showsession?id=emsx094700092865&ps=ticketingcine
+DURATION:PT1H30M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T181000Z
+SUMMARY:Congo Boy (VOST)
+UID:f0836289-2951-45bd-8fd5-77879c3e671d@f083.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Oliver Mears\n\nFloria Tosca et Mario Cavaradossi vivent l'un pour l'autre et pour leur art. Mais quand Cavaradossi aide un prisonnier évadé\, les amants s'attirent un ennemi mortel en la personne du Baron Scarpia\, le chef de la police. À la merci des désirs dépravés de Scarpia\, Tosca est forcée de passer un marché répugnant : coucher avec l'homme qu'elle déteste\, afin de sauver celui qu'elle aime. Peut-elle trouver une échappatoire ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRMQZBU#showsession?id=emsx094700092732&ps=ticketingcine
+DURATION:PT3H15M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20270619T130000Z
+SUMMARY:Tosca (The Royal Opera) (VOST)
+UID:b90dc745-2834-4af5-9f3d-9671aa52d40d@b90d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Rafiki Fariala\n\nBangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés\, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac\, tout en évitant les milices qui font régner la terreur dans la ville. Un jour\, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR3CNW1#showsession?id=emsx094700092864&ps=ticketingcine
+DURATION:PT1H30M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T141000Z
+SUMMARY:Congo Boy (VOST)
+UID:f7fff4d9-e918-4931-b4d0-3b55588fb739@f7ff.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700092862&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T180000Z
+SUMMARY:Fatherland (VOST)
+UID:4eb014cf-8eca-4909-934a-30715022b61d@4eb0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700092863&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T140000Z
+SUMMARY:Fatherland (VOST)
+UID:68ca558b-2821-46de-826d-40f004cd0ce0@68ca.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700093034&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261217T134500Z
+SUMMARY:Fatherland (VOST)
+UID:3b4fc0e1-97b1-42b3-933c-abd4c4416e7b@3b4f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700092663&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T173000Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:1ca1557c-75f5-44a8-a130-c3aa3210bab8@1ca1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Aurélie Raphaël\n\nLa vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel\, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël\, tout devient encore plus palpitant ! Avec Ernest et Célestine\, Noël est une célébration pleine de poésie\, de douceur et de tendresse !\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRTS47I#showsession?id=emsx094700093262&ps=ticketingcine
+DURATION:PT1H11M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T154000Z
+SUMMARY:Le Noël d'Ernest et Célestine (VOST)
+UID:ea679f03-f973-4ac7-a0ab-e48fa58fe46a@ea67.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Jordan Firstman\n\nPeter (Jordan Firstman)\, organisateur de soirées branchées à New York\, mène une existence aussi effrénée qu’insouciante\, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo\, le fils de 10 ans dont il ignorait l'existence\, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé\, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps\, un lien aussi inattendu que profond se tisse entre eux\, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIFRW7#showsession?id=emsx094700093125&ps=ticketingcine
+DURATION:PT2H2M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T193000Z
+SUMMARY:Club Kid (VOST)
+UID:836fe89f-754e-40e7-812f-2a6f6aa408ae@836f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700092771&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T094500Z
+SUMMARY:Fatherland (VOST)
+UID:2c027c70-ba9f-44c4-ae4a-781b0a4a3a2a@2c02.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Nicolas Pariser\n\nSur le point de se séparer de sa compagne avec qui il vit à Nancy\, Léo\, 49 ans\, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie\, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé\, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit\, respectueux\, aimant ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHVBEV#showsession?id=emsx094700092855&ps=ticketingcine
+DURATION:PT1H47M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T193000Z
+SUMMARY:Un peu avant minuit (VOST)
+UID:64b3fcfb-6753-44d0-b413-2c46dfaab5a0@64b3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : AWAWDEH Shayma\, DIEGO Anne-Sophie\, PIQUOT Lucie\, BELS Hadrien\, VINCENT Theo\n\n\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR3MGIA#showsession?id=emsx094700093443&ps=ticketingcine
+DURATION:PT2H
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T101500Z
+SUMMARY:COMPETITION NATIONALE 2 ASSOCIATION SEQUENCE 2026 (VOST)
+UID:2249b3ef-4d43-4d80-bd7f-b51e2b948172@2249.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700092758&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T190000Z
+SUMMARY:Fatherland (VOST)
+UID:8e616908-dbbd-44e1-9f76-3247e3685f33@8e61.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700093479&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T193000Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:cc53bd45-7ac1-49ff-88e8-c1e7e0edca89@cc53.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Aurélie Raphaël\n\nLa vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel\, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël\, tout devient encore plus palpitant ! Avec Ernest et Célestine\, Noël est une célébration pleine de poésie\, de douceur et de tendresse !\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRTS47I#showsession?id=emsx094700093481&ps=ticketingcine
+DURATION:PT1H11M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T140000Z
+SUMMARY:Le Noël d'Ernest et Célestine (VOST)
+UID:063daa88-3987-46e9-b2fb-4c6a6383911d@063d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : KEROB Elise\, ATEFI Goli\, BERNUCHON Chloe\, ELIEZER Flavie\, JAUZE Nathan\, KOLASA Maud\, PIJOLET Marie\, DUCKI Tamas\n\n\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRFH59E#showsession?id=emsx094700093447&ps=ticketingcine
+DURATION:PT2H
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T150000Z
+SUMMARY:COMPETITION JEUNE PUBLIC 6 9 ANS SEQUENCE 2026 (VOST)
+UID:2a13e38e-cf9a-4be3-bf46-791f8c8fddbd@2a13.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : JEFFERIES Aj\, TERZANO Tomas\, GOBI Ville\, JAUVAT Martin\, MURIE Anna\, FAUCONNIER Soline\, MANTZARIS Anna\, THURIES Aude\, BHASIN Pranav\n\n\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRVUCHM#showsession?id=emsx094700093446&ps=ticketingcine
+DURATION:PT2H
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T160000Z
+SUMMARY:HUMOUR SEQUENCE 2026 (VOST)
+UID:ea279983-e4f1-456e-a82b-b856b5cb1ae6@ea27.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Jordan Firstman\n\nPeter (Jordan Firstman)\, organisateur de soirées branchées à New York\, mène une existence aussi effrénée qu’insouciante\, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo\, le fils de 10 ans dont il ignorait l'existence\, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé\, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps\, un lien aussi inattendu que profond se tisse entre eux\, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIFRW7#showsession?id=emsx094700093116&ps=ticketingcine
+DURATION:PT2H2M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T194500Z
+SUMMARY:Club Kid (VOST)
+UID:11a8b3dd-d4bf-466d-b45c-9b54f698972c@11a8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700093465&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T193000Z
+SUMMARY:Fatherland (VOST)
+UID:e1ad3225-caf1-4f92-a128-a7d9cecf69c7@e1ad.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700092661&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T133000Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:dd96af7b-0e99-4545-8a59-148509cf55c0@dd96.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Nicolas Pariser\n\nSur le point de se séparer de sa compagne avec qui il vit à Nancy\, Léo\, 49 ans\, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie\, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé\, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit\, respectueux\, aimant ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHVBEV#showsession?id=emsx094700092857&ps=ticketingcine
+DURATION:PT1H47M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T132000Z
+SUMMARY:Un peu avant minuit (VOST)
+UID:4ba291f5-9b0d-4403-b755-68985f6cfa26@4ba2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700092850&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T134500Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:0095f99d-cb63-461d-9209-963d4555479b@0095.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700092665&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T153000Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:6cda641f-0e60-4362-9db3-087a687e0856@6cda.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Netia Jones\n\nPoussés par un pari\, deux jeunes hommes fomentent un plan pour tester la fidélité de leurs amantes. S’ensuit un jeu malsain de séduction et de pouvoir\, les quatre amants plongeant dans un monde étourdissant à la réalité changeante\, où la vérité vacille de plus en plus. Così fan tutte n’a pas perdu de son mordant depuis ses premières représentations scandaleuses en 1790. Pour ses débuts dans la salle principale\, Netia Jones\, directrice associée du Royal Opera\, réimagine la comédie de mœurs de Mozart et lui porte un regard contemporain acéré\, où les ruses de la romance du 18e siècle rencontrent des stratagèmes high-techs profondément satiriques. Pour endosser les rôles des amants\, on retrouve une distribution à la jeunesse enthousiasmante menée par Louise Alder\, Simone McIntosh\, Mingjie Lei et Huw Montague Rendall\, avec Gerald Finley dans le rôle du manipulateur Don Alfonso et Emily Pogorelc dans le rôle de Despina. À la baguette\, le chef d’orchestre Thomas Hengelbrock\, qui met en valeur les mélodies exquises qui sous-tendent les thèmes provocateurs et résolument modernes au cœur de cet opéra.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRI5WXV#showsession?id=emsx094700092730&ps=ticketingcine
+DURATION:PT3H30M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20270403T130000Z
+SUMMARY:Così fan tutte (The Royal Opera) (VOST)
+UID:08f551e4-3601-4256-8843-56b39fc3938a@08f5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Nicolas Pariser\n\nSur le point de se séparer de sa compagne avec qui il vit à Nancy\, Léo\, 49 ans\, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie\, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé\, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit\, respectueux\, aimant ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHVBEV#showsession?id=emsx094700093482&ps=ticketingcine
+DURATION:PT1H47M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T114000Z
+SUMMARY:Un peu avant minuit (VOST)
+UID:a29bd032-f705-43be-87f5-53cf5fa3331f@a29b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700092670&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T194500Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:0743a058-c63d-433a-802b-366b6e94875a@0743.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : AWAWDEH Shayma\, DIEGO Anne-Sophie\, PIQUOT Lucie\, BELS Hadrien\, VINCENT Theo\n\n\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR3MGIA#showsession?id=emsx094700093441&ps=ticketingcine
+DURATION:PT2H
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T170000Z
+SUMMARY:COMPETITION NATIONALE 2 ASSOCIATION SEQUENCE 2026 (VOST)
+UID:1efbde95-2053-4049-b4a4-529bc3825087@1efb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Nicolas Pariser\n\nSur le point de se séparer de sa compagne avec qui il vit à Nancy\, Léo\, 49 ans\, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie\, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé\, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit\, respectueux\, aimant ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHVBEV#showsession?id=emsx094700092866&ps=ticketingcine
+DURATION:PT1H47M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T200000Z
+SUMMARY:Un peu avant minuit (VOST)
+UID:9a929af1-9d24-48b3-8e16-99334f432b7d@9a92.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Nicolas Pariser\n\nSur le point de se séparer de sa compagne avec qui il vit à Nancy\, Léo\, 49 ans\, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie\, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé\, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit\, respectueux\, aimant ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHVBEV#showsession?id=emsx094700092846&ps=ticketingcine
+DURATION:PT1H47M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T172000Z
+SUMMARY:Un peu avant minuit (VOST)
+UID:96e5b868-b261-4417-bde2-d1a182744e00@96e5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700092854&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T173000Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:6b77bb4c-d918-4b66-b44d-c4c868ba3c9c@6b77.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Peter Wright\n\nCasse-Noisette est depuis longtemps l'une des manières les plus agréables de découvrir l'univers enchanté du ballet.\n\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRJQACV#showsession?id=emsx094700092729&ps=ticketingcine
+DURATION:PT2H20M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20270102T140000Z
+SUMMARY:Casse-Noisette (Royal Opera House) (VOST)
+UID:a66580b5-491a-45a2-8e67-80cf86f15a03@a665.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Marine Atlan\n\nUn groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre\, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR324CZ#showsession?id=emsx094700093261&ps=ticketingcine
+DURATION:PT2H25M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T115000Z
+SUMMARY:La Gradiva (VOST)
+UID:1db0ac60-b6a4-450c-9596-b7a2c2e4e591@1db0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Alain Cavalier\n\nCeci est l’histoire d’un filmeur. Alain Cavalier\, toujours accompagné de sa caméra continue de filmer passionnément la vie\, apprenant encore sur lui et surtout sur les autres.  Cependant il prend de l’âge et voit sa vitesse\, sa fraîcheur\, son audace\, sa légèreté baisser.  La gorge un peu serrée mais en riant\, il tient un journal filmé de son adieu au cinéma.  Cela sera son dernier film.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRVOCV6#showsession?id=emsx094700093483&ps=ticketingcine
+DURATION:PT1H25M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T121500Z
+SUMMARY:Merci d'être venu (VOST)
+UID:e68a9e81-8b54-4ac6-af6e-32b54394b04c@e68a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Nicolas Pariser\n\nSur le point de se séparer de sa compagne avec qui il vit à Nancy\, Léo\, 49 ans\, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie\, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé\, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit\, respectueux\, aimant ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHVBEV#showsession?id=emsx094700092870&ps=ticketingcine
+DURATION:PT1H47M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261213T165000Z
+SUMMARY:Un peu avant minuit (VOST)
+UID:c56d7198-14e1-4c63-ab7f-573b06379716@c56d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Nicolas Pariser\n\nSur le point de se séparer de sa compagne avec qui il vit à Nancy\, Léo\, 49 ans\, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie\, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé\, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit\, respectueux\, aimant ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHVBEV#showsession?id=emsx094700092856&ps=ticketingcine
+DURATION:PT1H47M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T153000Z
+SUMMARY:Un peu avant minuit (VOST)
+UID:cada2c25-e25f-4558-8a17-71486e12fe45@cada.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Alain Cavalier\n\nCeci est l’histoire d’un filmeur. Alain Cavalier\, toujours accompagné de sa caméra continue de filmer passionnément la vie\, apprenant encore sur lui et surtout sur les autres.  Cependant il prend de l’âge et voit sa vitesse\, sa fraîcheur\, son audace\, sa légèreté baisser.  La gorge un peu serrée mais en riant\, il tient un journal filmé de son adieu au cinéma.  Cela sera son dernier film.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRVOCV6#showsession?id=emsx094700093260&ps=ticketingcine
+DURATION:PT1H25M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T153000Z
+SUMMARY:Merci d'être venu (VOST)
+UID:5a576a46-78f6-4147-bb4f-e7b0a51c532e@5a57.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Marine Atlan\n\nUn groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre\, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR324CZ#showsession?id=emsx094700093115&ps=ticketingcine
+DURATION:PT2H25M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T171500Z
+SUMMARY:La Gradiva (VOST)
+UID:8c308b3a-747e-4a32-81fb-355001d9849c@8c30.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Maxence Voiseux\n\nDans le nord de la France\, Gabin\, le petit dernier de la famille Jourdel\, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées\, il a d’autres rêves : dresser une vache de concours\, devenir éleveur canin\, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon\, de ses 8 à ses 18 ans.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRC8QWG#showsession?id=emsx094700093123&ps=ticketingcine
+DURATION:PT1H45M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T144000Z
+SUMMARY:Gabin (VOST)
+UID:a8f7821f-7470-463c-a9cf-f811c0a46c83@a8f7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700092841&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T155000Z
+SUMMARY:Fatherland (VOST)
+UID:aa39ced7-97ea-45d5-a45e-3e3dacb4dc21@aa39.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Rafiki Fariala\n\nBangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés\, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac\, tout en évitant les milices qui font régner la terreur dans la ville. Un jour\, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR3CNW1#showsession?id=emsx094700093494&ps=ticketingcine
+DURATION:PT1H30M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T114000Z
+SUMMARY:Congo Boy (VOST)
+UID:010b9b5d-3bcb-497b-a329-0249eb926a2a@010b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Yoshifumi Kondo\n\nShizuku est une jeune collégienne de quatorze ans comme toutes les autres\, mais elle est passionnée de littérature et elle écrit des chansons. C’est l’été à Tokyo\, et elle a décidé de lire\, pendant les vacances\, une vingtaine de livres. Elle découvre qu’à chacun des romans qu’elle a choisis\, le nom de Seiji Amasawa apparaît sur la liste des personnes les ayant empruntés. Shizuku rencontre enfin ce Seiji.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHF8D6#showsession?id=emsx094700093468&ps=ticketingcine
+DURATION:PT1H50M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T114000Z
+SUMMARY:Si tu tends l'oreille (VOST)
+UID:de917541-c1dc-457b-b7a9-d511cf13a35b@de91.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Pascal Plisson\n\nNichée à 1 600 mètres d’altitude dans le minuscule hameau de La Gurraz (35 habitants)\, en Haute Tarentaise\, se trouve la plus petite école de France : huit élèves\, de la maternelle au CM2\, un seul lieu de savoir et de vie. Le film s’invite dans la vie de ces enfants\, de leur unique enseignante et de leurs familles qui\, chaque année\, font face à la même question : faute d’un nombre suffisant d’élèves\, l’école fermera-t-elle ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRZ4LMB#showsession?id=emsx094700093437&ps=ticketingcine
+DURATION:PT1H28M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261216T100000Z
+SUMMARY:Ma toute petite école (VOST)
+UID:40a05ff6-9535-4082-843a-a6d1442d78be@40a0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Jordan Firstman\n\nPeter (Jordan Firstman)\, organisateur de soirées branchées à New York\, mène une existence aussi effrénée qu’insouciante\, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo\, le fils de 10 ans dont il ignorait l'existence\, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé\, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps\, un lien aussi inattendu que profond se tisse entre eux\, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIFRW7#showsession?id=emsx094700093030&ps=ticketingcine
+DURATION:PT2H2M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T131500Z
+SUMMARY:Club Kid (VOST)
+UID:85341c98-c525-472e-8882-5b0ba94f9407@8534.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Alain Cavalier\n\nCeci est l’histoire d’un filmeur. Alain Cavalier\, toujours accompagné de sa caméra continue de filmer passionnément la vie\, apprenant encore sur lui et surtout sur les autres.  Cependant il prend de l’âge et voit sa vitesse\, sa fraîcheur\, son audace\, sa légèreté baisser.  La gorge un peu serrée mais en riant\, il tient un journal filmé de son adieu au cinéma.  Cela sera son dernier film.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRVOCV6#showsession?id=emsx094700093467&ps=ticketingcine
+DURATION:PT1H25M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T113000Z
+SUMMARY:Merci d'être venu (VOST)
+UID:942713ac-03eb-4ed0-882b-072e366c77b4@9427.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700092851&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T200000Z
+SUMMARY:Fatherland (VOST)
+UID:81ce1f82-87e6-4fc3-b33b-2e35ee3a98c9@81ce.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Damiano Michieletto\n\nSous la chaleur oppressante du soleil espagnol\, l'indomptable Carmen attire l'attention de Don José. Elle le met en garde\, il ne doit pas tomber amoureux d'elle\, mais l'obsession de l'homme est plus forte. La production torride de Michieletto fait son grand retour\, et jette une lumière aveuglante sur la luxure\, la violence et le désir destructeur au cœur de l'opéra plébiscité de Bizet. Une distribution prestigieuse donne vie à ce drame incandescent : Ginger Costa-Jackson incarne le flamboyant rôle-titre\, tandis que Russell Thomas se glisse dans la peau de Don José\, rongé par la jalousie et le désespoir. Après ses débuts au Royal Opera en 2023\, Sesto Quatrini revient pour diriger la partition électrisante et sensuelle de Bizet.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRKY2CE#showsession?id=emsx094700092728&ps=ticketingcine
+DURATION:PT3H35M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261219T140000Z
+SUMMARY:Carmen (The Royal Opera) (VOST)
+UID:1672a6fe-9882-432a-82a9-e0205c1deec3@1672.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : SOARES Daniel\, GUIGNARD Yohan\, GEORIS Mathieu\, HANOSSET Theo\, LAPLACE Aurelien\, CHEVALLIER Benjamin\, LHOMME Tristan\n\n\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRNKGKS#showsession?id=emsx094700093442&ps=ticketingcine
+DURATION:PT2H
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T190000Z
+SUMMARY:COMPETITION NATIONALE 3 ASSOCIATION SEQUENCE 2026 (VOST)
+UID:d20f4735-616a-40b2-98e0-fdc8e3a85cda@d20f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Kenneth MacMillan\n\nLa plus belle histoire d'amour de tous les temps racontée par le biais du ballet.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRSQKU7#showsession?id=emsx094700092733&ps=ticketingcine
+DURATION:PT3H30M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20270703T130000Z
+SUMMARY:Roméo et Juliette (The Royal Ballet) (VOST)
+UID:ac543f3d-8637-462e-8afd-379eb4d1f530@ac54.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700092667&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T133000Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:b5218cc0-fc3b-4769-adaa-bbe794f685c6@b521.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700092853&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T134500Z
+SUMMARY:Fatherland (VOST)
+UID:3d289fc1-31fa-4d34-afb9-52616e6715ae@3d28.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Nicolas Pariser\n\nSur le point de se séparer de sa compagne avec qui il vit à Nancy\, Léo\, 49 ans\, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie\, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé\, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit\, respectueux\, aimant ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHVBEV#showsession?id=emsx094700092867&ps=ticketingcine
+DURATION:PT1H47M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T160000Z
+SUMMARY:Un peu avant minuit (VOST)
+UID:1b7e3ca3-2851-4270-97e3-283617094917@1b7e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Rafiki Fariala\n\nBangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés\, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac\, tout en évitant les milices qui font régner la terreur dans la ville. Un jour\, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR3CNW1#showsession?id=emsx094700092860&ps=ticketingcine
+DURATION:PT1H30M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T174000Z
+SUMMARY:Congo Boy (VOST)
+UID:e9ba57d3-a790-4d01-b146-a248cce1c46f@e9ba.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700092852&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T154500Z
+SUMMARY:Fatherland (VOST)
+UID:1c19c3d5-5403-4db4-a62f-2b0d41fd08a0@1c19.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Marius Petipa\n\n\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHMGIH#showsession?id=emsx094700092731&ps=ticketingcine
+DURATION:PT3H25M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20270605T130000Z
+SUMMARY:Le Lac des cygnes (The Royal Ballet) (VOST)
+UID:b173799a-0578-45a5-aec0-6d0b7ebe2487@b173.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Jordan Firstman\n\nPeter (Jordan Firstman)\, organisateur de soirées branchées à New York\, mène une existence aussi effrénée qu’insouciante\, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo\, le fils de 10 ans dont il ignorait l'existence\, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé\, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps\, un lien aussi inattendu que profond se tisse entre eux\, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIFRW7#showsession?id=emsx094700093469&ps=ticketingcine
+DURATION:PT2H2M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261215T114500Z
+SUMMARY:Club Kid (VOST)
+UID:37b74591-2b1f-46db-bedb-40245e4d9885@37b7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Rafiki Fariala\n\nBangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés\, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac\, tout en évitant les milices qui font régner la terreur dans la ville. Un jour\, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR3CNW1#showsession?id=emsx094700093466&ps=ticketingcine
+DURATION:PT1H30M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261214T114000Z
+SUMMARY:Congo Boy (VOST)
+UID:87765526-dfc6-4206-88a3-dd2a0c75b06d@8776.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Nicolas Pariser\n\nSur le point de se séparer de sa compagne avec qui il vit à Nancy\, Léo\, 49 ans\, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie\, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé\, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit\, respectueux\, aimant ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHVBEV#showsession?id=emsx094700092845&ps=ticketingcine
+DURATION:PT1H47M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T125000Z
+SUMMARY:Un peu avant minuit (VOST)
+UID:c536e3e2-6819-460d-853a-8ef61d938aa8@c536.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700092662&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261212T195000Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:3594d36f-5ce5-4236-a973-6ec568832a74@3594.org
+END:VEVENT
+END:VCALENDAR
