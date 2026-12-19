@@ -1,0 +1,732 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Albert DUPONTEL\n\nDans une famille de croque-morts\, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève\, ils doivent accomplir le protocole funéraire par eux-mêmes.\nComment s’accorder pour brûler Maman ?\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/106?showId=1864
+DURATION:PT1H21M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T195000Z
+SUMMARY:IL FAUT BRULER MAMAN (VOST)
+UID:3be4ae6c-7970-4f1d-9346-27990a323019@3be4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Julien Elie\n\nBoca Chica\, Texas. Ce hameau\, enclavé entre le golfe du Mexique et le Rio Grande\, vit au rythme du bruit des vagues. Mais des changements irréversibles bouleversent cette contrée sauvage : les marais ont été asséchés\, les plages fermées\, les maisons rachetées. L'ombre qui se profile au-dessus de la plage est celle de la fusée de 50 étages de SpaceX\, d'Elon Musk\, en attente d'être lancée dans l'espace.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/131?showId=1839
+DURATION:PT1H41M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T111000Z
+SUMMARY:LES HORIZONS DISPARUS (VOST)
+UID:fdff77f3-0e0f-4ab0-9b95-44cd31a512f5@fdff.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Stéphane Brizé\n\nNouvellement embauchée dans le département des Ressources Humaines d'une grande compagnie d'assurances\, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l'entreprise. Jusqu'à ce qu'elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions\, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite...\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/113?showId=1833
+DURATION:PT1H42M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T102000Z
+SUMMARY:UN BON PETIT SOLDAT (VOST)
+UID:ada30080-ed31-4f00-823b-5789f71caf59@ada3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1901
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261224T132000Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:31106c60-5798-43e8-9da2-58d60ddb94d7@3110.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Rodolfo Pastor\n\nAprès plusieurs épisodes au cinéma\, Capelito s’apprête à tirer sa révérence. L’occasion pour lui de révéler\, dans une ultime série de courts\, plusieurs facettes de son personnage et\, notamment\, l’origine du curieux pouvoir de son nez magique.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/136?showId=1838
+DURATION:PT40M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T100000Z
+SUMMARY:DERNIER COUP DE CHAPEAU POUR CAPELITO (VOST)
+UID:d4e98024-1a69-4df0-ada1-94dbd11347c8@d4e9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Grant Gee\n\nJuin 1961\, New York. Le légendaire pianiste Bill Evans a créé le trio de jazz parfait et vient d’enregistrer deux albums mythiques\, quand son bassiste et âme soeur Scott LaFaro meurt tragiquement dans un accident de voiture. Sous le choc\, le jeune homme arrête de jouer pour la première fois depuis son enfance et s’enfonce dans le doute et les addictions. Son frère le trouve au bord de la rupture\, et l’emmène pour une retraite forcée et salvatrice dans la maison de famille en Floride…\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/134?showId=1845
+DURATION:PT1H42M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T192000Z
+SUMMARY:EVERYBODY DIGS BILL EVANS (VOST)
+UID:82c8f39e-f64f-42d2-91cd-859391cba309@82c8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Albert DUPONTEL\n\nDans une famille de croque-morts\, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève\, ils doivent accomplir le protocole funéraire par eux-mêmes.\nComment s’accorder pour brûler Maman ?\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/106?showId=1903
+DURATION:PT1H21M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261224T095000Z
+SUMMARY:IL FAUT BRULER MAMAN (VOST)
+UID:5df5e0d5-cbc4-48f2-80b9-b125b8256f47@5df5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Albert DUPONTEL\n\nDans une famille de croque-morts\, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève\, ils doivent accomplir le protocole funéraire par eux-mêmes.\nComment s’accorder pour brûler Maman ?\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/106?showId=1834
+DURATION:PT1H21M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T153000Z
+SUMMARY:IL FAUT BRULER MAMAN (VOST)
+UID:07eb5a8e-f08e-42a5-b6ce-637561bf0724@07eb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Pegah Ahangarani\n\nÀ travers cinq portraits de ses proches\, autant de figures de résistance\, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles\, vidéos familiales\, images de manifestations\, articles de presse et enregistrements sonores\, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026\, elle tisse un dialogue entre mémoire individuelle et histoire collective\, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/132?showId=1872
+DURATION:PT1H37M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T184000Z
+SUMMARY:VIENDRA LA REVOLUTION (VOST)
+UID:20fb7bc5-b87d-4cbd-9133-e87067f4075d@20fb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Gregg Araki\n\nÀ huit ans\, Brian se réveille dans la cave de sa maison\, le nez en sang\, sans souvenir de ce qui lui est arrivé. Dix ans plus tard\, convaincu d'avoir été enlevé par des extraterrestres\, il tente de retrouver Neil\, un garçon de son ancienne équipe de baseball devenu un jeune homme magnétique et insaisissable. Avec lui\, Brian cherche à dénouer le mystère de leur enfance\, qui les empêche encore de vivre.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/143?showId=1897
+DURATION:PT1H46M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T155000Z
+SUMMARY:MYSTERIOUS SKIN (VOST)
+UID:349ea698-133b-4d35-96dc-c6f3e705cc2c@349e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Bertrand Mandico\n\nLe portrait d’une comédienne allant faire son dernier film à Rome dans les années 1980.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/31?showId=1899
+DURATION:PT1H47M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T200000Z
+SUMMARY:ROMA ELASTICA (VOST)
+UID:881375b2-366d-4c1f-8b8a-84622d02fe9b@8813.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Anthony Chen\n\nSingapour\, aujourd’hui.\n\nJunyang\, 21 ans\, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose.\n\nSon père\, un veuf qui travaille dur pour les faire vivre\, courtise une femme exubérante.\n\nEnsemble\, les deux générations devront cohabiter et réinventer une famille.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/142?showId=1891
+DURATION:PT2H38M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T123000Z
+SUMMARY:UNE FAMILLE DE SINGAPOUR (VOST)
+UID:0514adeb-5ced-4747-bc33-f20cdbb4bb2a@0514.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Rodolfo Pastor\n\nAprès plusieurs épisodes au cinéma\, Capelito s’apprête à tirer sa révérence. L’occasion pour lui de révéler\, dans une ultime série de courts\, plusieurs facettes de son personnage et\, notamment\, l’origine du curieux pouvoir de son nez magique.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/136?showId=1824
+DURATION:PT40M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T100000Z
+SUMMARY:DERNIER COUP DE CHAPEAU POUR CAPELITO (VOST)
+UID:1b495b8a-31d7-4fb8-87f9-fdc7da7b60d9@1b49.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Bruno Santamaría Razo\n\nMexico\, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans\, il apprend que son père est malade\, mais tout le monde continue à chanter et danser pour conjurer le sort\, comme dans une chanson de salsa.\nTrente ans plus tard\, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/140?showId=1873
+DURATION:PT1H46M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T173000Z
+SUMMARY:SIX MOIS DANS LA MAISON ROSE ET BLEUE (VOST)
+UID:2653914e-3c07-4626-8ac1-0037f81ae434@2653.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Pegah Ahangarani\n\nÀ travers cinq portraits de ses proches\, autant de figures de résistance\, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles\, vidéos familiales\, images de manifestations\, articles de presse et enregistrements sonores\, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026\, elle tisse un dialogue entre mémoire individuelle et histoire collective\, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/132?showId=1908
+DURATION:PT1H37M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261224T110000Z
+SUMMARY:VIENDRA LA REVOLUTION (VOST)
+UID:1c3fe39f-6007-4696-a576-6273164221b6@1c3f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Lukas Dhont\n\n1916. Première guerre mondiale. Front belge. Pierre vient de rejoindre les troupes\, impatient de faire ses preuves. Derrière les lignes\, dans l'équipe de ravitaillement en vivres et en matériel\, Francis organise des spectacles pour maintenir le moral des soldats. Alors que les combats font rage\, chacun tente d’échapper à la brutalité de la guerre\, ne serait-ce qu'un instant.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/89?showId=1865
+DURATION:PT2H8M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T150000Z
+SUMMARY:LES BRAVES (VOST)
+UID:80c127a1-30ed-468d-8a33-a2034d6d1835@80c1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Martin McDonagh\n\nPeu avant le coup d'État chilien de 1973\, deux agents de la CIA\, Chris et Lee\, sont envoyés de Santiago vers l'île de Pâques par leur supérieur\, MJ. Au milieu des statues emblématiques de l'île\, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours\, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/103?showId=1832
+DURATION:PT1H57M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T174000Z
+SUMMARY:WILD HORSE NINE (VOST)
+UID:c4204dfc-5704-4879-a371-ea7e72b1f53e@c420.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Travis Knight\n\nPrue\, une jeune fille courageuse\, part à la recherche de son petit frère\, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/135?showId=1855
+DURATION:PT2H10M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T131500Z
+SUMMARY:WILDWOOD LA PROPHETIE DE LA FORET (VOST)
+UID:41c009e2-56f4-4f21-849e-469abb704d42@41c0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Martin McDonagh\n\nPeu avant le coup d'État chilien de 1973\, deux agents de la CIA\, Chris et Lee\, sont envoyés de Santiago vers l'île de Pâques par leur supérieur\, MJ. Au milieu des statues emblématiques de l'île\, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours\, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/103?showId=1857
+DURATION:PT1H57M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T125000Z
+SUMMARY:WILD HORSE NINE (VOST)
+UID:1e8545d6-51b2-4229-a2ea-6a68f83e3e6b@1e85.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Travis Knight\n\nPrue\, une jeune fille courageuse\, part à la recherche de son petit frère\, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/135?showId=1840
+DURATION:PT2H10M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T102000Z
+SUMMARY:WILDWOOD LA PROPHETIE DE LA FORET (VOST)
+UID:7845918a-a3ad-4f74-81cf-a5c46793d3b9@7845.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1876
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T170000Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:c2927e03-45dd-4a05-a222-9e895eeae65e@c292.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Lukas Dhont\n\n1916. Première guerre mondiale. Front belge. Pierre vient de rejoindre les troupes\, impatient de faire ses preuves. Derrière les lignes\, dans l'équipe de ravitaillement en vivres et en matériel\, Francis organise des spectacles pour maintenir le moral des soldats. Alors que les combats font rage\, chacun tente d’échapper à la brutalité de la guerre\, ne serait-ce qu'un instant.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/89?showId=1875
+DURATION:PT2H8M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T130000Z
+SUMMARY:LES BRAVES (VOST)
+UID:792ed901-ff9a-41b6-b4d3-cd603003bdb6@792e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1846
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T130000Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:b360b190-b2f0-4325-98bd-c0fbf8f5c6e2@b360.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Pierre Le Gall\n\nÉtienne est routier. Accroché à la route\, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz\, un camionneur polonais\, sa solitude est bouleversée.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/54?showId=1862
+DURATION:PT1H31M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T111000Z
+SUMMARY:DU FIOUL DANS LES ARTERES (VOST)
+UID:0bb7ef4b-90b0-49f2-a1e8-054f6d5a953e@0bb7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Grant Gee\n\nJuin 1961\, New York. Le légendaire pianiste Bill Evans a créé le trio de jazz parfait et vient d’enregistrer deux albums mythiques\, quand son bassiste et âme soeur Scott LaFaro meurt tragiquement dans un accident de voiture. Sous le choc\, le jeune homme arrête de jouer pour la première fois depuis son enfance et s’enfonce dans le doute et les addictions. Son frère le trouve au bord de la rupture\, et l’emmène pour une retraite forcée et salvatrice dans la maison de famille en Floride…\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/134?showId=1882
+DURATION:PT1H42M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T110000Z
+SUMMARY:EVERYBODY DIGS BILL EVANS (VOST)
+UID:2def43f0-6321-4e0d-a5ac-80b1d3f0f2ff@2def.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Pierre Le Gall\n\nÉtienne est routier. Accroché à la route\, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz\, un camionneur polonais\, sa solitude est bouleversée.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/54?showId=1911
+DURATION:PT1H31M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261224T173000Z
+SUMMARY:DU FIOUL DANS LES ARTERES (VOST)
+UID:1ac1f67a-53d8-4602-947b-7ab0e33eca9b@1ac1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Martin McDonagh\n\nPeu avant le coup d'État chilien de 1973\, deux agents de la CIA\, Chris et Lee\, sont envoyés de Santiago vers l'île de Pâques par leur supérieur\, MJ. Au milieu des statues emblématiques de l'île\, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours\, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/103?showId=1869
+DURATION:PT1H57M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T101000Z
+SUMMARY:WILD HORSE NINE (VOST)
+UID:de9467af-a077-438a-801b-fe880a10001f@de94.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Travis Knight\n\nPrue\, une jeune fille courageuse\, part à la recherche de son petit frère\, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/135?showId=1827
+DURATION:PT2H10M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T154000Z
+SUMMARY:WILDWOOD LA PROPHETIE DE LA FORET (VOST)
+UID:28e9f36c-6907-4a96-a00c-23e61e0cbf81@28e9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Anthony Chen\n\nSingapour\, aujourd’hui.\n\nJunyang\, 21 ans\, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose.\n\nSon père\, un veuf qui travaille dur pour les faire vivre\, courtise une femme exubérante.\n\nEnsemble\, les deux générations devront cohabiter et réinventer une famille.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/142?showId=1894
+DURATION:PT2H38M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T201500Z
+SUMMARY:UNE FAMILLE DE SINGAPOUR (VOST)
+UID:f3ba1217-9bc7-48c0-b5a4-e79d15748b2f@f3ba.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Bruno Santamaría Razo\n\nMexico\, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans\, il apprend que son père est malade\, mais tout le monde continue à chanter et danser pour conjurer le sort\, comme dans une chanson de salsa.\nTrente ans plus tard\, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/140?showId=1851
+DURATION:PT1H46M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T150000Z
+SUMMARY:SIX MOIS DANS LA MAISON ROSE ET BLEUE (VOST)
+UID:3469a29c-2f4d-4261-a02f-d4d618e1eb7e@3469.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Travis Knight\n\nPrue\, une jeune fille courageuse\, part à la recherche de son petit frère\, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/135?showId=1856
+DURATION:PT2H10M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T171500Z
+SUMMARY:WILDWOOD LA PROPHETIE DE LA FORET (VOST)
+UID:53f09a9c-f40b-4c69-9a05-70ddae4758d8@53f0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Pegah Ahangarani\n\nÀ travers cinq portraits de ses proches\, autant de figures de résistance\, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles\, vidéos familiales\, images de manifestations\, articles de presse et enregistrements sonores\, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026\, elle tisse un dialogue entre mémoire individuelle et histoire collective\, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/132?showId=1842
+DURATION:PT1H37M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T195000Z
+SUMMARY:VIENDRA LA REVOLUTION (VOST)
+UID:0886f331-b71c-44a5-8d3e-44021479a93d@0886.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Pegah Ahangarani\n\nÀ travers cinq portraits de ses proches\, autant de figures de résistance\, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles\, vidéos familiales\, images de manifestations\, articles de presse et enregistrements sonores\, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026\, elle tisse un dialogue entre mémoire individuelle et histoire collective\, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/132?showId=1854
+DURATION:PT1H37M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T104500Z
+SUMMARY:VIENDRA LA REVOLUTION (VOST)
+UID:a3651a64-2106-44af-945b-02d855897d4e@a365.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Travis Knight\n\nPrue\, une jeune fille courageuse\, part à la recherche de son petit frère\, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/135?showId=1826
+DURATION:PT2H10M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T200000Z
+SUMMARY:WILDWOOD LA PROPHETIE DE LA FORET (VOST)
+UID:690d08ac-beca-45ae-9884-6e10a95687a9@690d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1877
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T094000Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:d57fd097-5741-467b-9cdb-0c534fa358b4@d57f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1902
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261224T163000Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:9dd5f44a-7371-446c-b03f-bdf84289171a@9dd5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Bertrand Mandico\n\nLe portrait d’une comédienne allant faire son dernier film à Rome dans les années 1980.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/31?showId=1910
+DURATION:PT1H47M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261224T151500Z
+SUMMARY:ROMA ELASTICA (VOST)
+UID:8dc966bc-145b-4cc9-be90-5865160b45a8@8dc9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Travis Knight\n\nPrue\, une jeune fille courageuse\, part à la recherche de son petit frère\, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/135?showId=1905
+DURATION:PT2H10M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261224T134000Z
+SUMMARY:WILDWOOD LA PROPHETIE DE LA FORET (VOST)
+UID:7099df97-063b-407f-ad4e-5707b7f5685c@7099.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Pierre Le Gall\n\nÉtienne est routier. Accroché à la route\, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz\, un camionneur polonais\, sa solitude est bouleversée.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/54?showId=1844
+DURATION:PT1H31M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T131000Z
+SUMMARY:DU FIOUL DANS LES ARTERES (VOST)
+UID:c130d9ba-c6ba-40c8-870b-9dee0ed33a38@c130.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1860
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T190000Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:78abaff1-5b9d-4489-b7ca-2ee4a71df2c5@78ab.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1886
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T111000Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:90d80784-1e41-4f18-bb30-d8c790e1f085@90d8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Rodolfo Pastor\n\nAprès plusieurs épisodes au cinéma\, Capelito s’apprête à tirer sa révérence. L’occasion pour lui de révéler\, dans une ultime série de courts\, plusieurs facettes de son personnage et\, notamment\, l’origine du curieux pouvoir de son nez magique.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/136?showId=1907
+DURATION:PT40M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261224T100000Z
+SUMMARY:DERNIER COUP DE CHAPEAU POUR CAPELITO (VOST)
+UID:3b958b47-aa50-4ded-ab60-56abfcd920c3@3b95.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Louis Clichy\n\nPrix Spécial du Jury Un certain regard – Festival de Cannes\n\nDans une ferme au cœur de la Beauce\, Christophe\, 11 ans\, règle ses pas sur ceux de son père. Mais à l’école\, à la maison\, sur le tracteur\, Christophe penche… et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles\, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara\, avec qui tout semble devenir possible.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/81?showId=1866
+DURATION:PT1H31M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T173000Z
+SUMMARY:LE CORSET (VOST)
+UID:c766da42-da76-469e-8b12-51a7618d4f84@c766.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Vincent Chabloz\n\nDepuis l’enfance\, Vincent Chabloz nourrit une passion profonde pour Derborence\, une vallée des Alpes\, majestueuse et marquée par son histoire. Le cinéaste animalier nous invite à découvrir ce territoire exceptionnel à travers ceux qui l’habitent toute l’année : renards\, chamois\, chouettes\, hermines\, hirondelles de rochers\, et toute la faune sauvage. Un voyage tendre et émerveillé qui célèbre la beauté du vivant et rappelle la nécessité de protéger le monde fragile auquel nous appartenons.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/139?showId=1781
+DURATION:PT1H23M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261226T153000Z
+SUMMARY:LE TEMPS DES ANIMAUX (VOST)
+UID:9d582b8f-bb18-4a90-b6a8-67e3684dc498@9d58.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Rodolfo Pastor\n\nAprès plusieurs épisodes au cinéma\, Capelito s’apprête à tirer sa révérence. L’occasion pour lui de révéler\, dans une ultime série de courts\, plusieurs facettes de son personnage et\, notamment\, l’origine du curieux pouvoir de son nez magique.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/136?showId=1885
+DURATION:PT40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T100000Z
+SUMMARY:DERNIER COUP DE CHAPEAU POUR CAPELITO (VOST)
+UID:4f300c4b-0277-440c-b3d5-2ca536509e1a@4f30.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Emmanuel Marre\n\nSeptembre 1940. Henri Marre débarque seul à Vichy. Sans connaissances\, il aspire à se faire une place dans le nouveau régime. Dans sa valise\, son manuscrit politique autodidacte Notre salut qu’il entend faire publier. Henri veut aider à sauver la France de la débâcle\, mais peut-être et surtout se sauver de sa propre débâcle…\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/29?showId=1884
+DURATION:PT2H39M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T194000Z
+SUMMARY:NOTRE SALUT (VOST)
+UID:fa996431-fefd-42a3-8ce5-a4958889db33@fa99.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1836
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T171500Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:e8c15996-7638-4b85-a7d1-54e5739ac493@e8c1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Grant Gee\n\nJuin 1961\, New York. Le légendaire pianiste Bill Evans a créé le trio de jazz parfait et vient d’enregistrer deux albums mythiques\, quand son bassiste et âme soeur Scott LaFaro meurt tragiquement dans un accident de voiture. Sous le choc\, le jeune homme arrête de jouer pour la première fois depuis son enfance et s’enfonce dans le doute et les addictions. Son frère le trouve au bord de la rupture\, et l’emmène pour une retraite forcée et salvatrice dans la maison de famille en Floride…\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/134?showId=1825
+DURATION:PT1H42M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T203000Z
+SUMMARY:EVERYBODY DIGS BILL EVANS (VOST)
+UID:0826feb7-85de-4f12-88c3-a1d67dd01164@0826.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1835
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T123000Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:328e30df-c2fd-4e78-a222-f49b265ec770@328e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1837
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T201500Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:283ab46a-fadb-413c-973b-2458e8de04e5@283a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Albert DUPONTEL\n\nDans une famille de croque-morts\, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève\, ils doivent accomplir le protocole funéraire par eux-mêmes.\nComment s’accorder pour brûler Maman ?\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/106?showId=1849
+DURATION:PT1H21M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T125000Z
+SUMMARY:IL FAUT BRULER MAMAN (VOST)
+UID:19316a5a-166d-4844-81ba-90470ed37943@1931.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Rodolfo Pastor\n\nAprès plusieurs épisodes au cinéma\, Capelito s’apprête à tirer sa révérence. L’occasion pour lui de révéler\, dans une ultime série de courts\, plusieurs facettes de son personnage et\, notamment\, l’origine du curieux pouvoir de son nez magique.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/136?showId=1883
+DURATION:PT40M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T100000Z
+SUMMARY:DERNIER COUP DE CHAPEAU POUR CAPELITO (VOST)
+UID:328c013c-3768-4052-89a5-e17dff7913eb@328c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1847
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T160000Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:8959fbb0-26fd-4c75-9ff9-273376b59b63@8959.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : FLEISCHMANN Peter\n\n\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/27?showId=1830
+DURATION:PT1H55M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T111500Z
+SUMMARY:LA FAILLE (VOST)
+UID:d77d315b-393c-473e-a911-0d676fefc1bc@d77d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Pierre Le Gall\n\nÉtienne est routier. Accroché à la route\, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz\, un camionneur polonais\, sa solitude est bouleversée.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/54?showId=1887
+DURATION:PT1H31M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T141500Z
+SUMMARY:DU FIOUL DANS LES ARTERES (VOST)
+UID:4ab92c82-c3b7-4a97-894b-094f80c95c22@4ab9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Bruno Santamaría Razo\n\nMexico\, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans\, il apprend que son père est malade\, mais tout le monde continue à chanter et danser pour conjurer le sort\, comme dans une chanson de salsa.\nTrente ans plus tard\, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/140?showId=1829
+DURATION:PT1H46M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T133000Z
+SUMMARY:SIX MOIS DANS LA MAISON ROSE ET BLEUE (VOST)
+UID:4320fab2-7353-4c28-9046-eee0a78a945c@4320.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Stéphane Brizé\n\nNouvellement embauchée dans le département des Ressources Humaines d'une grande compagnie d'assurances\, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l'entreprise. Jusqu'à ce qu'elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions\, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite...\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/113?showId=1870
+DURATION:PT1H42M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T123000Z
+SUMMARY:UN BON PETIT SOLDAT (VOST)
+UID:db88b495-f331-48ed-815b-f21170840c3a@db88.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Travis Knight\n\nPrue\, une jeune fille courageuse\, part à la recherche de son petit frère\, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/135?showId=1892
+DURATION:PT2H10M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T153000Z
+SUMMARY:WILDWOOD LA PROPHETIE DE LA FORET (VOST)
+UID:81657478-eaff-4c7e-867d-3eceea4c444f@8165.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Louis Clichy\n\nPrix Spécial du Jury Un certain regard – Festival de Cannes\n\nDans une ferme au cœur de la Beauce\, Christophe\, 11 ans\, règle ses pas sur ceux de son père. Mais à l’école\, à la maison\, sur le tracteur\, Christophe penche… et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles\, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara\, avec qui tout semble devenir possible.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/81?showId=1880
+DURATION:PT1H31M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T164500Z
+SUMMARY:LE CORSET (VOST)
+UID:9c91ca5a-5f76-4d46-a956-6ae1fdf4ef7a@9c91.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Travis Knight\n\nPrue\, une jeune fille courageuse\, part à la recherche de son petit frère\, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/135?showId=1871
+DURATION:PT2H10M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T200000Z
+SUMMARY:WILDWOOD LA PROPHETIE DE LA FORET (VOST)
+UID:334a907d-db6e-448d-80a6-bb0316e2c76d@334a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1861
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T101500Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:27e785d4-94b0-4465-a825-505635c7b152@27e7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Pegah Ahangarani\n\nÀ travers cinq portraits de ses proches\, autant de figures de résistance\, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles\, vidéos familiales\, images de manifestations\, articles de presse et enregistrements sonores\, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026\, elle tisse un dialogue entre mémoire individuelle et histoire collective\, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/132?showId=1831
+DURATION:PT1H37M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T125000Z
+SUMMARY:VIENDRA LA REVOLUTION (VOST)
+UID:6640b7c9-6a62-420a-9da5-856da2aa0379@6640.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Julien Elie\n\nBoca Chica\, Texas. Ce hameau\, enclavé entre le golfe du Mexique et le Rio Grande\, vit au rythme du bruit des vagues. Mais des changements irréversibles bouleversent cette contrée sauvage : les marais ont été asséchés\, les plages fermées\, les maisons rachetées. L'ombre qui se profile au-dessus de la plage est celle de la fusée de 50 étages de SpaceX\, d'Elon Musk\, en attente d'être lancée dans l'espace.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/131?showId=1874
+DURATION:PT1H41M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T153000Z
+SUMMARY:LES HORIZONS DISPARUS (VOST)
+UID:609db7a6-e04a-414e-b4b4-d66f1a279c01@609d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Pierre Le Gall\n\nÉtienne est routier. Accroché à la route\, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz\, un camionneur polonais\, sa solitude est bouleversée.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/54?showId=1681
+DURATION:PT1H31M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T150000Z
+SUMMARY:DU FIOUL DANS LES ARTERES (VOST)
+UID:eda3aa19-5f82-42a7-b8e5-7082b847233e@eda3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Grant Gee\n\nJuin 1961\, New York. Le légendaire pianiste Bill Evans a créé le trio de jazz parfait et vient d’enregistrer deux albums mythiques\, quand son bassiste et âme soeur Scott LaFaro meurt tragiquement dans un accident de voiture. Sous le choc\, le jeune homme arrête de jouer pour la première fois depuis son enfance et s’enfonce dans le doute et les addictions. Son frère le trouve au bord de la rupture\, et l’emmène pour une retraite forcée et salvatrice dans la maison de famille en Floride…\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/134?showId=1904
+DURATION:PT1H42M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261224T113000Z
+SUMMARY:EVERYBODY DIGS BILL EVANS (VOST)
+UID:6ed930a6-7e2e-4b0b-8f14-8dff1e4c98b2@6ed9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Pierre Le Gall\n\nÉtienne est routier. Accroché à la route\, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz\, un camionneur polonais\, sa solitude est bouleversée.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/54?showId=1881
+DURATION:PT1H31M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T204500Z
+SUMMARY:DU FIOUL DANS LES ARTERES (VOST)
+UID:9c193e30-7a0a-4d08-912e-ca3a93c78e51@9c19.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Travis Knight\n\nPrue\, une jeune fille courageuse\, part à la recherche de son petit frère\, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/135?showId=1890
+DURATION:PT2H10M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T095000Z
+SUMMARY:WILDWOOD LA PROPHETIE DE LA FORET (VOST)
+UID:f9d11c29-63db-42aa-ae0f-d9d7f88d994b@f9d1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Travis Knight\n\nPrue\, une jeune fille courageuse\, part à la recherche de son petit frère\, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/135?showId=1841
+DURATION:PT2H10M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T144000Z
+SUMMARY:WILDWOOD LA PROPHETIE DE LA FORET (VOST)
+UID:4e089b29-f543-4240-ba00-4ddb99a52c4d@4e08.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Anthony Chen\n\nSingapour\, aujourd’hui.\n\nJunyang\, 21 ans\, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose.\n\nSon père\, un veuf qui travaille dur pour les faire vivre\, courtise une femme exubérante.\n\nEnsemble\, les deux générations devront cohabiter et réinventer une famille.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/142?showId=1900
+DURATION:PT2H38M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261224T101500Z
+SUMMARY:UNE FAMILLE DE SINGAPOUR (VOST)
+UID:e55dff0b-fc17-4aef-9329-312e0b35f227@e55d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1889
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T191500Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:c5753032-28c9-4fce-8d0c-fb722be49f13@c575.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Bertrand Mandico\n\nLe portrait d’une comédienne allant faire son dernier film à Rome dans les années 1980.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/31?showId=1896
+DURATION:PT1H47M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T134000Z
+SUMMARY:ROMA ELASTICA (VOST)
+UID:27efce5f-9ac9-4485-b6e9-55b6be6acf81@27ef.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Rodolfo Pastor\n\nAprès plusieurs épisodes au cinéma\, Capelito s’apprête à tirer sa révérence. L’occasion pour lui de révéler\, dans une ultime série de courts\, plusieurs facettes de son personnage et\, notamment\, l’origine du curieux pouvoir de son nez magique.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/136?showId=1853
+DURATION:PT40M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T100000Z
+SUMMARY:DERNIER COUP DE CHAPEAU POUR CAPELITO (VOST)
+UID:058aaa78-4abb-497f-a76a-f6d202a521f4@058a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : FLEISCHMANN Peter\n\n\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/27?showId=1879
+DURATION:PT1H55M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T143000Z
+SUMMARY:LA FAILLE (VOST)
+UID:042d139a-eec2-4cb5-bfe2-8613b7ffa113@042d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1848
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T190000Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:be57296f-36f2-4665-a815-ee8d6f221bb4@be57.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Bruno Santamaría Razo\n\nMexico\, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans\, il apprend que son père est malade\, mais tout le monde continue à chanter et danser pour conjurer le sort\, comme dans une chanson de salsa.\nTrente ans plus tard\, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/140?showId=1909
+DURATION:PT1H46M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261224T131000Z
+SUMMARY:SIX MOIS DANS LA MAISON ROSE ET BLEUE (VOST)
+UID:36d174fe-9f7c-435e-86b1-0ffe1fbb4dfe@36d1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Stéphane Brizé\n\nNouvellement embauchée dans le département des Ressources Humaines d'une grande compagnie d'assurances\, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l'entreprise. Jusqu'à ce qu'elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions\, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite...\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/113?showId=1895
+DURATION:PT1H42M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T113000Z
+SUMMARY:UN BON PETIT SOLDAT (VOST)
+UID:78faa012-1cc3-4ea6-8691-4da5777f6cb2@78fa.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Pegah Ahangarani\n\nÀ travers cinq portraits de ses proches\, autant de figures de résistance\, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles\, vidéos familiales\, images de manifestations\, articles de presse et enregistrements sonores\, elle traverse plus de quarante années d’histoire de l’Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026\, elle tisse un dialogue entre mémoire individuelle et histoire collective\, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/132?showId=1898
+DURATION:PT1H37M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T180000Z
+SUMMARY:VIENDRA LA REVOLUTION (VOST)
+UID:8dbd9338-1721-42d7-9044-ceedd2221820@8dbd.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1859
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T155000Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:9e061378-befc-4184-9075-51f9d0c9ecc4@9e06.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Stéphane Brizé\n\nNouvellement embauchée dans le département des Ressources Humaines d'une grande compagnie d'assurances\, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l'entreprise. Jusqu'à ce qu'elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions\, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite...\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/113?showId=1843
+DURATION:PT1H42M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T171000Z
+SUMMARY:UN BON PETIT SOLDAT (VOST)
+UID:364aeb76-f126-4642-b35e-7bbdba5ef9d4@364a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Stéphane Brizé\n\nNouvellement embauchée dans le département des Ressources Humaines d'une grande compagnie d'assurances\, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l'entreprise. Jusqu'à ce qu'elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions\, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite...\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/113?showId=1858
+DURATION:PT1H42M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T151000Z
+SUMMARY:UN BON PETIT SOLDAT (VOST)
+UID:52b7bb4e-c12b-4d3e-8eda-3b590a6eb377@52b7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Bruno Santamaría Razo\n\nMexico\, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans\, il apprend que son père est malade\, mais tout le monde continue à chanter et danser pour conjurer le sort\, comme dans une chanson de salsa.\nTrente ans plus tard\, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/140?showId=1867
+DURATION:PT1H46M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T193000Z
+SUMMARY:SIX MOIS DANS LA MAISON ROSE ET BLEUE (VOST)
+UID:3727168c-60f6-4f8f-9634-4d2128752219@3727.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Anthony Chen\n\nSingapour\, aujourd’hui.\n\nJunyang\, 21 ans\, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose.\n\nSon père\, un veuf qui travaille dur pour les faire vivre\, courtise une femme exubérante.\n\nEnsemble\, les deux générations devront cohabiter et réinventer une famille.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/142?showId=1906
+DURATION:PT2H38M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261224T161500Z
+SUMMARY:UNE FAMILLE DE SINGAPOUR (VOST)
+UID:a82c1f62-70e2-46ad-84b6-a1102183fce5@a82c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Grant Gee\n\nJuin 1961\, New York. Le légendaire pianiste Bill Evans a créé le trio de jazz parfait et vient d’enregistrer deux albums mythiques\, quand son bassiste et âme soeur Scott LaFaro meurt tragiquement dans un accident de voiture. Sous le choc\, le jeune homme arrête de jouer pour la première fois depuis son enfance et s’enfonce dans le doute et les addictions. Son frère le trouve au bord de la rupture\, et l’emmène pour une retraite forcée et salvatrice dans la maison de famille en Floride…\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/134?showId=1863
+DURATION:PT1H42M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261221T130000Z
+SUMMARY:EVERYBODY DIGS BILL EVANS (VOST)
+UID:1fddade2-5877-4849-ab3c-7a3c2eb10a61@1fdd.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Albert DUPONTEL\n\nDans une famille de croque-morts\, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève\, ils doivent accomplir le protocole funéraire par eux-mêmes.\nComment s’accorder pour brûler Maman ?\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/106?showId=1878
+DURATION:PT1H21M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T124000Z
+SUMMARY:IL FAUT BRULER MAMAN (VOST)
+UID:bb2a475e-f410-4ec8-b8c3-b1dcf2c1662b@bb2a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Travis Knight\n\nPrue\, une jeune fille courageuse\, part à la recherche de son petit frère\, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/135?showId=1868
+DURATION:PT2H10M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261222T142000Z
+SUMMARY:WILDWOOD LA PROPHETIE DE LA FORET (VOST)
+UID:08c70e01-8a8d-47c2-a2af-8feaaf22c56b@08c7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 4\n\nRéalisateur : Bruno Santamaría Razo\n\nMexico\, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans\, il apprend que son père est malade\, mais tout le monde continue à chanter et danser pour conjurer le sort\, comme dans une chanson de salsa.\nTrente ans plus tard\, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/140?showId=1828
+DURATION:PT1H46M
+LOCATION:American Cosmograph (Salle 4)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T182000Z
+SUMMARY:SIX MOIS DANS LA MAISON ROSE ET BLEUE (VOST)
+UID:aae655b9-a259-4542-9d57-7b209cb677c4@aae6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Bruno Santamaría Razo\n\nMexico\, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans\, il apprend que son père est malade\, mais tout le monde continue à chanter et danser pour conjurer le sort\, comme dans une chanson de salsa.\nTrente ans plus tard\, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/140?showId=1893
+DURATION:PT1H46M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T181000Z
+SUMMARY:SIX MOIS DANS LA MAISON ROSE ET BLEUE (VOST)
+UID:59929f36-d5cc-4747-b704-09a3fbd5f459@5992.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Javier Calvo\, Javier Ambrossi\n\nEspagne 1932\, 1937\, 2017. Trois hommes. Trois époques. Un même fil invisible de désir\, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/45?showId=1888
+DURATION:PT2H40M
+LOCATION:American Cosmograph (Salle 2)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261223T161000Z
+SUMMARY:LA BOLA NEGRA (VOST)
+UID:2b0558c9-3ae7-4d59-8f8a-42207d1ad8ce@2b05.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Emmanuel Marre\n\nSeptembre 1940. Henri Marre débarque seul à Vichy. Sans connaissances\, il aspire à se faire une place dans le nouveau régime. Dans sa valise\, son manuscrit politique autodidacte Notre salut qu’il entend faire publier. Henri veut aider à sauver la France de la débâcle\, mais peut-être et surtout se sauver de sa propre débâcle…\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/29?showId=1823
+DURATION:PT2H39M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261219T095000Z
+SUMMARY:NOTRE SALUT (VOST)
+UID:4c2aa77a-737f-4ce0-9b10-4eb4c67fa9ee@4c2a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Lukas Dhont\n\n1916. Première guerre mondiale. Front belge. Pierre vient de rejoindre les troupes\, impatient de faire ses preuves. Derrière les lignes\, dans l'équipe de ravitaillement en vivres et en matériel\, Francis organise des spectacles pour maintenir le moral des soldats. Alors que les combats font rage\, chacun tente d’échapper à la brutalité de la guerre\, ne serait-ce qu'un instant.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/89?showId=1852
+DURATION:PT2H8M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T172000Z
+SUMMARY:LES BRAVES (VOST)
+UID:99f24431-97a6-46e8-817b-6b2c373ab291@99f2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 3\n\nRéalisateur : Bruno Santamaría Razo\n\nMexico\, début des années 90. Bruno grandit dans une famille joyeuse et insouciante. Le jour de ses onze ans\, il apprend que son père est malade\, mais tout le monde continue à chanter et danser pour conjurer le sort\, comme dans une chanson de salsa.\nTrente ans plus tard\, Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose et bleue de son enfance.\n\nRéservervation : https://toulousecosmograph.cine.boutique/media/140?showId=1850
+DURATION:PT1H46M
+LOCATION:American Cosmograph (Salle 3)\, 24 Rue Montardy\, 31000 Toulouse
+DTSTART:20261220T104500Z
+SUMMARY:SIX MOIS DANS LA MAISON ROSE ET BLEUE (VOST)
+UID:c14d0b60-3d5e-417c-93f3-932c5cac8fff@c14d.org
+END:VEVENT
+END:VCALENDAR

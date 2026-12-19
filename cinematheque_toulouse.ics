@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:Salle 1\n\nRéalisateur : Frank Capra\n\nLulu Smith est une jeune employée qui tombe amoureuse d’un avocat à bord d’un bateau. Mais\, leur avenir ensemble s’obscurcit quand Bob lui annonce qu’il est marié. Se destinant à une carrière politique\, il refuse de divorcer. Lulu se fait alors passer pour une domestique.\n\nRéservervation : https://www.ticketingcine.com/EMS1135/FRWESES#showsession?id=emsx113500007775&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:Cinémathèque de Toulouse (Salle 1)\, 69 Rue du Taur\, 31000 Toulouse
+DTSTART:20261219T180000Z
+SUMMARY:Amour défendu (VOST)
+UID:8fe35516-e0f5-4d55-b413-64aaa7ab3e50@8fe3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Victor Fleming\n\nSéduisante prostituée recherchée par la police de Saïgon\, Vantine trouve refuge dans la plantation de Dennis Carson. Vantine et Dennis ne tardent pas à tomber dans les bras l'un de l'autre mais le bel aventurier s'éprend bientôt de l'élégante et inaccessible Barbara Willis\, récemment arrivée sur la plantation avec son mari.\n\nRéservervation : https://www.ticketingcine.com/EMS1135/FRVLFG5#showsession?id=emsx113500007777&ps=ticketingcine
+DURATION:PT1H23M
+LOCATION:Cinémathèque de Toulouse (Salle 2)\, 69 Rue du Taur\, 31000 Toulouse
+DTSTART:20261220T150000Z
+SUMMARY:La belle de Saigon (VOST)
+UID:d8e3021a-65c6-42e0-955c-3d3dafcad813@d8e3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 1\n\nRéalisateur : Jean-Pierre Melville\n\nÀ peine libéré de prison\, Corey\, un truand monte un fabuleux hold-up avec l’aide de Vogel\, un gangster évadé et de Jansen\, un ancien policier alcoolique. Le coup réussit. Le receleur\, effrayé par l’importance du butin\, leur recommande de s’adresser à un spécialiste. Ce dernier n’est autre que le commissaire François Mattei chargé de l’enquête.\r Çakyamuni le Solitaire\, dit Sidarta Gautama le Sage\, dit le Bouddah se saisit d'un morceau de craie rouge\, traça un cercle et dit : « Quand des hommes\, même s'ils l'ignorent\, doivent se retrouver un jour\, tout peut arriver à chacun d'entre eux et ils peuvent suivre des chemins divergents. Au jour dit\, inéluctablement\, ils seront réunis dans le cercle rouge. »\n\nRéservervation : https://www.ticketingcine.com/EMS1135/FRGUH0R#showsession?id=emsx113500007776&ps=ticketingcine
+DURATION:PT2H20M
+LOCATION:Cinémathèque de Toulouse (Salle 1)\, 69 Rue du Taur\, 31000 Toulouse
+DTSTART:20261219T200000Z
+SUMMARY:Le Cercle Rouge (VOST)
+UID:bd0462f4-f078-474c-ae1e-995560335952@bd04.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 1\n\nRéalisateur : Andrew Adamson\, Vicky Jenson\n\nShrek\, un ogre verdâtre\, cynique et malicieux\, a élu domicile dans un marécage qu’il croit être un havre de paix. Un matin\, alors qu’il sort faire sa toilette\, il découvre de petites créatures agaçantes qui errent dans son marais. Shrek se rend alors au château du seigneur Lord Farquaad\, qui aurait soi‐disant expulsé ces êtres de son royaume. Ce dernier souhaite épouser la princesse Fiona\, mais celle‐ci est retenue prisonnière par un abominable dragon. Il lui faut un chevalier assez brave pour secourir la belle. Shrek accepte d’accomplir cette mission. En échange\, le seigneur devra débarrasser son marécage de ces créatures envahissantes. Or\, la princesse Fiona cache un secret terrifiant qui va entraîner Shrek et son compagnon l’âne dans une palpitante et périlleuse aventure.\n\nRéservervation : https://www.ticketingcine.com/EMS1135/FRO22MV#showsession?id=emsx113500007809&ps=ticketingcine
+DURATION:PT1H29M
+LOCATION:Cinémathèque de Toulouse (Salle 1)\, 69 Rue du Taur\, 31000 Toulouse
+DTSTART:20261219T150000Z
+SUMMARY:Shrek (VOST)
+UID:5b42607b-704a-4614-bb4a-8addfd51b125@5b42.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 1\n\nRéalisateur : Carlos Saura\n\nUne production de Pere Portabella à travers sa société Films 59. Les quatre cents coups d’un groupe de délinquants\r\nde la banlieue de Madrid\, alors en pleine construction. Une radiographie de la jeunesse populaire d’après-guerre civile et un premier long métrage pour Carlos Saura\, digne héritier du néoréalisme italien.\n\nRéservervation : https://www.ticketingcine.com?EMS1135#showsession?id=emsx113500007883&ps=ticketingcine
+DURATION:PT1H28M
+LOCATION:Cinémathèque de Toulouse (Salle 1)\, 69 Rue du Taur\, 31000 Toulouse
+DTSTART:20270119T200000Z
+SUMMARY:LES VOYOUS (VOST)
+UID:3375f242-9437-46d5-bec8-37ddcfd3239d@3375.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Zdenek Miler\n\nLes aventures de la petite taupe continuent avec cinq nouveaux courts métrages...\n\nRéservervation : https://www.ticketingcine.com/EMS1135/FRTK6HZ#showsession?id=emsx113500007869&ps=ticketingcine
+DURATION:PT44M
+LOCATION:Cinémathèque de Toulouse (Salle 2)\, 69 Rue du Taur\, 31000 Toulouse
+DTSTART:20270131T153000Z
+SUMMARY:Les Nouvelles aventures de la petite taupe (VOST)
+UID:b790032a-498e-4b4b-ab61-da684323025f@b790.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 2\n\nRéalisateur : Jean-Pierre Melville\n\nMoreau est chargé d'enquêter sur la disparition d'un délégué français à l'ONU. Aidé de son ami photographe\, Delmas\, il découvre des photos du diplomate en compagnie de trois femmes différentes. Ils vont tenter de retrouver ces femmes et ainsi d'éclaircir cette mystérieuse disparition…\n\nRéservervation : https://www.ticketingcine.com/EMS1135/FRVZYCL#showsession?id=emsx113500007774&ps=ticketingcine
+DURATION:PT1H24M
+LOCATION:Cinémathèque de Toulouse (Salle 2)\, 69 Rue du Taur\, 31000 Toulouse
+DTSTART:20261219T170000Z
+SUMMARY:Deux Hommes dans Manhattan (VOST)
+UID:fa04d724-e970-4940-ada4-a830e7f11889@fa04.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 1\n\nRéalisateur : Vincent Patar\, Stéphane Aubier\, Benjamin Renner\n\nDans le monde conventionnel des ours\, il est mal vu de se lier d’amitié avec une souris. Et pourtant\, Ernest\, gros ours marginal\, clown et musicien\, va accueillir chez lui la petite Célestine\, une orpheline qui a fui le monde souterrain des rongeurs. Ces deux solitaires vont se soutenir et se réconforter\, et bousculer ainsi l’ordre établi.\n\nRéservervation : https://www.ticketingcine.com/EMS1135/FRX2OQ0#showsession?id=emsx113500007778&ps=ticketingcine
+DURATION:PT1H19M
+LOCATION:Cinémathèque de Toulouse (Salle 1)\, 69 Rue du Taur\, 31000 Toulouse
+DTSTART:20261220T153000Z
+SUMMARY:Ernest et Célestine (VOST)
+UID:299fb3a5-d5d1-46c3-97cb-c1e6d1bc0a79@299f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Salle 1\n\nRéalisateur : Jean-Pierre Melville\n\nOctobre 1942. «Ingénieur distingué des Ponts et Chaussées\, soupçonné de pensée gaulliste\, semblant jouir d'une certaine influence»\, Philippe Gerbier est interné dans un camp français puis transféré au quartier général de la Gestapo de l'hôtel Majestic à Paris. Il s'en évade en tuant une sentinelle.\n\nRéservervation : https://www.ticketingcine.com/EMS1135/FR4359H#showsession?id=emsx113500007779&ps=ticketingcine
+DURATION:PT2H20M
+LOCATION:Cinémathèque de Toulouse (Salle 1)\, 69 Rue du Taur\, 31000 Toulouse
+DTSTART:20261220T170000Z
+SUMMARY:L'Armée des Ombres (VOST)
+UID:14e4152e-562c-4bc1-a165-bcd69f716e7c@14e4.org
+END:VEVENT
+END:VCALENDAR
