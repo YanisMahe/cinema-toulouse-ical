@@ -1,0 +1,540 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : James Gray\n\nNew York\, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens\, avec leurs deux garçons adolescents\, Scott et Ben. Un soir\, Gary\, le frère d'Irwin\, réapparaît après une longue absence et lui propose de s'associer.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRI6YHI#showsession?id=emsx094700093555&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T195000Z
+SUMMARY:Paper Tiger (VOST)
+UID:01897320-e41d-44e1-b8d1-b3c3d10ffde7@0189.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Sébastien Laudenbach\n\nDans les ruelles de Séville\, Salva\, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen\, jeune femme libre et flamboyante. Le destin de Carmen\, oiseau rebelle\, est entre leurs mains.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRPQB4Y#showsession?id=emsx094700093307&ps=ticketingcine
+DURATION:PT1H30M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T094500Z
+SUMMARY:Carmen\, l'oiseau rebelle (VOST)
+UID:4d52b279-4ac0-47d8-8b7c-d1679ee4bf29@4d52.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Jay Duplass\n\nLa veille de Noël\, Cliff\, humoriste qui se relève doucement d’une grosse dépression\, se casse une dent. Il se rend chez Didi\, dentiste de garde et fraîchement divorcée. Par un concours de circonstances\, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants\, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRNMJ5S#showsession?id=emsx094700092956&ps=ticketingcine
+DURATION:PT1H40M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T131500Z
+SUMMARY:The Baltimorons - Noël à Baltimore (VOST)
+UID:2952af9c-dcb9-4cff-a54b-99cf367c4b9b@2952.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Joost van den Bosch\, Erik Verkerk\n\nLes enfants\, vous vous souvenez de Tom\, le petit chat roux\, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver\, ils vont découvrir la neige pour la première fois ! Mais les deux compères vont aussi faire la connaissance de leur nouveau voisin : un énorme chien tout poilu\, qui se lance très vite à leur poursuite… Que la course en luge commence !\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRILX2C#showsession?id=emsx094700093291&ps=ticketingcine
+DURATION:PT1H2M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T133000Z
+SUMMARY:Le Merveilleux hiver de Tom le chat (VOST)
+UID:15ca43d2-8ab4-4d65-9755-6010aaaafaf1@15ca.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Aurélie Raphaël\n\nLa vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel\, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël\, tout devient encore plus palpitant ! Avec Ernest et Célestine\, Noël est une célébration pleine de poésie\, de douceur et de tendresse !\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRTS47I#showsession?id=emsx094700093293&ps=ticketingcine
+DURATION:PT1H11M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261230T133000Z
+SUMMARY:Le Noël d'Ernest et Célestine (VOST)
+UID:5b4e47de-e03d-4aa8-ab12-2d4f33b87c74@5b4e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Damien Chazelle\n\nAu cœur de Los Angeles\, une actrice en devenir prénommée Mia sert des cafés entre deux auditions. De son côté\, Sebastian\, passionné de jazz\, joue du piano dans des clubs miteux pour assurer sa subsistance. Tous deux sont bien loin de la vie rêvée à laquelle ils aspirent… Le destin va réunir ces doux rêveurs\, mais leur coup de foudre résistera-t-il aux tentations\, aux déceptions\, et à la vie trépidante d’Hollywood ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRV8JNO#showsession?id=emsx094700093470&ps=ticketingcine
+DURATION:PT2H8M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T144500Z
+SUMMARY:La La Land (VOST)
+UID:d06c29fa-c940-4824-9908-3cf7b23448c7@d06c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Clio Barnard\n\nCinq amis. Cinq vies. D'innombrables espoirs. Patrick\, Shiv\, Rian\, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble\, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui\, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham\, les secrets enfouis refont surface.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIVIW9#showsession?id=emsx094700093325&ps=ticketingcine
+DURATION:PT1H49M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T154000Z
+SUMMARY:Je vois des immeubles tomber comme la foudre (VOST)
+UID:2e5b8fc1-5ee5-4039-ad17-48fcc0e0de0b@2e5b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Aurélie Raphaël\n\nLa vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel\, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël\, tout devient encore plus palpitant ! Avec Ernest et Célestine\, Noël est une célébration pleine de poésie\, de douceur et de tendresse !\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRTS47I#showsession?id=emsx094700093323&ps=ticketingcine
+DURATION:PT1H11M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T100000Z
+SUMMARY:Le Noël d'Ernest et Célestine (VOST)
+UID:9e0d944f-a87b-40c0-8509-021b924265e5@9e0d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Clio Barnard\n\nCinq amis. Cinq vies. D'innombrables espoirs. Patrick\, Shiv\, Rian\, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble\, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui\, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham\, les secrets enfouis refont surface.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIVIW9#showsession?id=emsx094700093305&ps=ticketingcine
+DURATION:PT1H49M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T193000Z
+SUMMARY:Je vois des immeubles tomber comme la foudre (VOST)
+UID:c321b30c-5dac-4073-9cd7-64e4e825f810@c321.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Sophie Heldman\n\nÉdimbourg\, 1810. Deux enseignantes voient leur vie basculer lorsqu'une de leurs élèves les accuse d'entretenir une liaison amoureuse.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRV80WP#showsession?id=emsx094700093622&ps=ticketingcine
+DURATION:PT1H54M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T171500Z
+SUMMARY:The Education Of Jane Cumming (VOST)
+UID:32b337d2-5378-44b1-8cb2-79827163d5a5@32b3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700093085&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T114500Z
+SUMMARY:Fatherland (VOST)
+UID:76e7e694-6c5d-416b-b373-c852fe0e7bb2@76e7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : James Gray\n\nNew York\, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens\, avec leurs deux garçons adolescents\, Scott et Ben. Un soir\, Gary\, le frère d'Irwin\, réapparaît après une longue absence et lui propose de s'associer.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRI6YHI#showsession?id=emsx094700093624&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T195000Z
+SUMMARY:Paper Tiger (VOST)
+UID:99e5ff58-4076-4f2c-bd4e-e81e0f78f179@99e5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Sébastien Laudenbach\n\nDans les ruelles de Séville\, Salva\, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen\, jeune femme libre et flamboyante. Le destin de Carmen\, oiseau rebelle\, est entre leurs mains.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRPQB4Y#showsession?id=emsx094700093318&ps=ticketingcine
+DURATION:PT1H30M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T141000Z
+SUMMARY:Carmen\, l'oiseau rebelle (VOST)
+UID:eff4fb9a-7caa-4181-8b6c-bf73e2aedbab@eff4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Kai Stänicke\n\nAprès 14 ans\, Hein revient dans son village insulaire\, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRF00CW#showsession?id=emsx094700093314&ps=ticketingcine
+DURATION:PT2H7M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T193000Z
+SUMMARY:Le Procès (VOST)
+UID:c64cdced-1a66-409b-a5e1-e7541191c6eb@c64c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Yoshifumi Kondo\n\nShizuku est une jeune collégienne de quatorze ans comme toutes les autres\, mais elle est passionnée de littérature et elle écrit des chansons. C’est l’été à Tokyo\, et elle a décidé de lire\, pendant les vacances\, une vingtaine de livres. Elle découvre qu’à chacun des romans qu’elle a choisis\, le nom de Seiji Amasawa apparaît sur la liste des personnes les ayant empruntés. Shizuku rencontre enfin ce Seiji.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHF8D6#showsession?id=emsx094700093539&ps=ticketingcine
+DURATION:PT1H50M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T094500Z
+SUMMARY:Si tu tends l'oreille (VOST)
+UID:55539dec-1859-45c4-9468-a112ad0ca09f@5553.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Kai Stänicke\n\nAprès 14 ans\, Hein revient dans son village insulaire\, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRF00CW#showsession?id=emsx094700093597&ps=ticketingcine
+DURATION:PT2H7M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T122000Z
+SUMMARY:Le Procès (VOST)
+UID:67510ff9-c953-4461-ade7-e8150555ccb6@6751.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Sébastien Laudenbach\n\nDans les ruelles de Séville\, Salva\, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen\, jeune femme libre et flamboyante. Le destin de Carmen\, oiseau rebelle\, est entre leurs mains.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRPQB4Y#showsession?id=emsx094700093332&ps=ticketingcine
+DURATION:PT1H30M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T094500Z
+SUMMARY:Carmen\, l'oiseau rebelle (VOST)
+UID:617a89b8-0998-43d6-8383-7626d1762801@617a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Sophie Heldman\n\nÉdimbourg\, 1810. Deux enseignantes voient leur vie basculer lorsqu'une de leurs élèves les accuse d'entretenir une liaison amoureuse.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRV80WP#showsession?id=emsx094700093309&ps=ticketingcine
+DURATION:PT1H54M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T114000Z
+SUMMARY:The Education Of Jane Cumming (VOST)
+UID:f94a7881-8d29-4b1a-9f7c-7348d2f69e3e@f94a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Clio Barnard\n\nCinq amis. Cinq vies. D'innombrables espoirs. Patrick\, Shiv\, Rian\, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble\, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui\, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham\, les secrets enfouis refont surface.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIVIW9#showsession?id=emsx094700093316&ps=ticketingcine
+DURATION:PT1H49M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T151500Z
+SUMMARY:Je vois des immeubles tomber comme la foudre (VOST)
+UID:150227c1-1bb1-4fb3-a170-fe579a553b1a@1502.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Sébastien Laudenbach\n\nDans les ruelles de Séville\, Salva\, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen\, jeune femme libre et flamboyante. Le destin de Carmen\, oiseau rebelle\, est entre leurs mains.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRPQB4Y#showsession?id=emsx094700093308&ps=ticketingcine
+DURATION:PT1H30M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T140000Z
+SUMMARY:Carmen\, l'oiseau rebelle (VOST)
+UID:f6029121-cce5-4508-b113-01b4accff0ff@f602.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Sophie Heldman\n\nÉdimbourg\, 1810. Deux enseignantes voient leur vie basculer lorsqu'une de leurs élèves les accuse d'entretenir une liaison amoureuse.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRV80WP#showsession?id=emsx094700093315&ps=ticketingcine
+DURATION:PT1H54M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T171500Z
+SUMMARY:The Education Of Jane Cumming (VOST)
+UID:1c951c71-89a3-41e4-ad0d-161805764cfd@1c95.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700093328&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T132000Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:4500174d-c078-468e-ae47-c0d069f03398@4500.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Clio Barnard\n\nCinq amis. Cinq vies. D'innombrables espoirs. Patrick\, Shiv\, Rian\, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble\, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui\, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham\, les secrets enfouis refont surface.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIVIW9#showsession?id=emsx094700093081&ps=ticketingcine
+DURATION:PT1H49M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T174000Z
+SUMMARY:Je vois des immeubles tomber comme la foudre (VOST)
+UID:da278712-bf6e-48cc-87e3-89421fa67a5a@da27.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Sophie Heldman\n\nÉdimbourg\, 1810. Deux enseignantes voient leur vie basculer lorsqu'une de leurs élèves les accuse d'entretenir une liaison amoureuse.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRV80WP#showsession?id=emsx094700093324&ps=ticketingcine
+DURATION:PT1H54M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T131500Z
+SUMMARY:The Education Of Jane Cumming (VOST)
+UID:4bb7800a-45c1-4407-b0e5-eac9b17c8a03@4bb7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700093083&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T173000Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:54a5a193-d557-4001-a758-fde90964b99d@54a5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : James Gray\n\nNew York\, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens\, avec leurs deux garçons adolescents\, Scott et Ben. Un soir\, Gary\, le frère d'Irwin\, réapparaît après une longue absence et lui propose de s'associer.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRI6YHI#showsession?id=emsx094700093553&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T194000Z
+SUMMARY:Paper Tiger (VOST)
+UID:fb65a28a-c47c-4c95-9792-49191bdb8092@fb65.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Jay Duplass\n\nLa veille de Noël\, Cliff\, humoriste qui se relève doucement d’une grosse dépression\, se casse une dent. Il se rend chez Didi\, dentiste de garde et fraîchement divorcée. Par un concours de circonstances\, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants\, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRNMJ5S#showsession?id=emsx094700092955&ps=ticketingcine
+DURATION:PT1H40M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T171500Z
+SUMMARY:The Baltimorons - Noël à Baltimore (VOST)
+UID:f83c09d0-65ec-42a0-810b-bec96867038f@f83c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Kai Stänicke\n\nAprès 14 ans\, Hein revient dans son village insulaire\, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRF00CW#showsession?id=emsx094700092961&ps=ticketingcine
+DURATION:PT2H7M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T094500Z
+SUMMARY:Le Procès (VOST)
+UID:1cabe798-c79e-4e65-b376-c2d62a6e8aa3@1cab.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Marine Atlan\n\nUn groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre\, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR324CZ#showsession?id=emsx094700093583&ps=ticketingcine
+DURATION:PT2H25M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T191500Z
+SUMMARY:La Gradiva (VOST)
+UID:3a26c74e-d004-455f-a5d9-766ba940cf62@3a26.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : James Gray\n\nNew York\, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens\, avec leurs deux garçons adolescents\, Scott et Ben. Un soir\, Gary\, le frère d'Irwin\, réapparaît après une longue absence et lui propose de s'associer.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRI6YHI#showsession?id=emsx094700093623&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T103000Z
+SUMMARY:Paper Tiger (VOST)
+UID:dadbf76a-4377-46d8-8298-485ba096f346@dadb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Joost van den Bosch\, Erik Verkerk\n\nLes enfants\, vous vous souvenez de Tom\, le petit chat roux\, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver\, ils vont découvrir la neige pour la première fois ! Mais les deux compères vont aussi faire la connaissance de leur nouveau voisin : un énorme chien tout poilu\, qui se lance très vite à leur poursuite… Que la course en luge commence !\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRILX2C#showsession?id=emsx094700093596&ps=ticketingcine
+DURATION:PT1H2M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T093000Z
+SUMMARY:Le Merveilleux hiver de Tom le chat (VOST)
+UID:3c918c90-2cd5-4b59-8d8a-906378fbaf29@3c91.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700093320&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T160000Z
+SUMMARY:Fatherland (VOST)
+UID:d7ee8772-26a6-436a-90cb-f77f386face0@d7ee.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Jay Duplass\n\nLa veille de Noël\, Cliff\, humoriste qui se relève doucement d’une grosse dépression\, se casse une dent. Il se rend chez Didi\, dentiste de garde et fraîchement divorcée. Par un concours de circonstances\, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants\, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRNMJ5S#showsession?id=emsx094700092954&ps=ticketingcine
+DURATION:PT1H40M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T112000Z
+SUMMARY:The Baltimorons - Noël à Baltimore (VOST)
+UID:2cb9977e-b48e-4b7c-ac9c-1ba27ec49183@2cb9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Clio Barnard\n\nCinq amis. Cinq vies. D'innombrables espoirs. Patrick\, Shiv\, Rian\, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble\, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui\, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham\, les secrets enfouis refont surface.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIVIW9#showsession?id=emsx094700093317&ps=ticketingcine
+DURATION:PT1H49M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T194500Z
+SUMMARY:Je vois des immeubles tomber comme la foudre (VOST)
+UID:50776f42-ac6f-4e66-9ed3-d74f494139a3@5077.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Sébastien Laudenbach\n\nDans les ruelles de Séville\, Salva\, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen\, jeune femme libre et flamboyante. Le destin de Carmen\, oiseau rebelle\, est entre leurs mains.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRPQB4Y#showsession?id=emsx094700093084&ps=ticketingcine
+DURATION:PT1H30M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T133000Z
+SUMMARY:Carmen\, l'oiseau rebelle (VOST)
+UID:4b64860a-e9e3-41f6-9270-f278ca15e478@4b64.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700093312&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T180000Z
+SUMMARY:Fatherland (VOST)
+UID:42a95971-1a6f-4186-b396-49596080cf38@42a9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Kenneth MacMillan\n\nLa plus belle histoire d'amour de tous les temps racontée par le biais du ballet.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRSQKU7#showsession?id=emsx094700092733&ps=ticketingcine
+DURATION:PT3H30M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20270703T130000Z
+SUMMARY:Roméo et Juliette (The Royal Ballet) (VOST)
+UID:a1808ad6-3399-45ca-80d6-d6a8effecf05@a180.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Jay Duplass\n\nLa veille de Noël\, Cliff\, humoriste qui se relève doucement d’une grosse dépression\, se casse une dent. Il se rend chez Didi\, dentiste de garde et fraîchement divorcée. Par un concours de circonstances\, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants\, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRNMJ5S#showsession?id=emsx094700092957&ps=ticketingcine
+DURATION:PT1H40M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T173000Z
+SUMMARY:The Baltimorons - Noël à Baltimore (VOST)
+UID:320c6d39-34a5-47ed-979c-e6e57e4f7a71@320c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Clio Barnard\n\nCinq amis. Cinq vies. D'innombrables espoirs. Patrick\, Shiv\, Rian\, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble\, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui\, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham\, les secrets enfouis refont surface.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIVIW9#showsession?id=emsx094700093326&ps=ticketingcine
+DURATION:PT1H49M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T200000Z
+SUMMARY:Je vois des immeubles tomber comme la foudre (VOST)
+UID:a7faa9f8-7f9c-4204-a4fa-64cddb88afb9@a7fa.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Joost van den Bosch\, Erik Verkerk\n\nLes enfants\, vous vous souvenez de Tom\, le petit chat roux\, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver\, ils vont découvrir la neige pour la première fois ! Mais les deux compères vont aussi faire la connaissance de leur nouveau voisin : un énorme chien tout poilu\, qui se lance très vite à leur poursuite… Que la course en luge commence !\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRILX2C#showsession?id=emsx094700093292&ps=ticketingcine
+DURATION:PT1H2M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T133000Z
+SUMMARY:Le Merveilleux hiver de Tom le chat (VOST)
+UID:1d9fa271-97b8-4ba5-8843-8b4eed4778e2@1d9f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Jay Duplass\n\nLa veille de Noël\, Cliff\, humoriste qui se relève doucement d’une grosse dépression\, se casse une dent. Il se rend chez Didi\, dentiste de garde et fraîchement divorcée. Par un concours de circonstances\, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants\, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRNMJ5S#showsession?id=emsx094700092952&ps=ticketingcine
+DURATION:PT1H40M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T200000Z
+SUMMARY:The Baltimorons - Noël à Baltimore (VOST)
+UID:3ba6d694-6fa3-4fdb-bc67-7fcb136d1e10@3ba6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Kai Stänicke\n\nAprès 14 ans\, Hein revient dans son village insulaire\, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRF00CW#showsession?id=emsx094700092996&ps=ticketingcine
+DURATION:PT2H7M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T093000Z
+SUMMARY:Le Procès (VOST)
+UID:75ac4f1f-a1ba-4b8d-9b01-66a76aee890d@75ac.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Jordan Firstman\n\nPeter (Jordan Firstman)\, organisateur de soirées branchées à New York\, mène une existence aussi effrénée qu’insouciante\, rythmée par les nuits festives et les excès. Sa vie bascule lorsqu'Arlo\, le fils de 10 ans dont il ignorait l'existence\, frappe à sa porte. Dépassé par ce rôle de père qu'il n'avait jamais envisagé\, il est rapidement conquis par le charme et la spontanéité de l’enfant. Au fil du temps\, un lien aussi inattendu que profond se tisse entre eux\, et Peter découvre enfin qu’il existe une vie au-delà de la prochaine fête.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIFRW7#showsession?id=emsx094700093621&ps=ticketingcine
+DURATION:PT2H2M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T195000Z
+SUMMARY:Club Kid (VOST)
+UID:da0a8a20-600c-4dc5-9e18-4a2ac4689461@da0a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700093327&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T174500Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:30f8b675-497a-415c-9f7e-32e52d97721c@30f8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Kai Stänicke\n\nAprès 14 ans\, Hein revient dans son village insulaire\, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRF00CW#showsession?id=emsx094700092966&ps=ticketingcine
+DURATION:PT2H7M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T144000Z
+SUMMARY:Le Procès (VOST)
+UID:9bb46af2-95f5-4160-860b-b81f52bfdf01@9bb4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Jay Duplass\n\nLa veille de Noël\, Cliff\, humoriste qui se relève doucement d’une grosse dépression\, se casse une dent. Il se rend chez Didi\, dentiste de garde et fraîchement divorcée. Par un concours de circonstances\, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants\, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRNMJ5S#showsession?id=emsx094700092958&ps=ticketingcine
+DURATION:PT1H40M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T194500Z
+SUMMARY:The Baltimorons - Noël à Baltimore (VOST)
+UID:30f48749-c0ba-40e7-972c-757380080060@30f4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Aurélie Raphaël\n\nLa vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel\, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël\, tout devient encore plus palpitant ! Avec Ernest et Célestine\, Noël est une célébration pleine de poésie\, de douceur et de tendresse !\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRTS47I#showsession?id=emsx094700093589&ps=ticketingcine
+DURATION:PT1H11M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T131500Z
+SUMMARY:Le Noël d'Ernest et Célestine (VOST)
+UID:765c17b0-b767-4f80-8ca8-2f4e0717d785@765c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : James Gray\n\nNew York\, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens\, avec leurs deux garçons adolescents\, Scott et Ben. Un soir\, Gary\, le frère d'Irwin\, réapparaît après une longue absence et lui propose de s'associer.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRI6YHI#showsession?id=emsx094700093554&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T171500Z
+SUMMARY:Paper Tiger (VOST)
+UID:088722e4-c005-4a08-bfec-3e374c3fe796@0887.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Clio Barnard\n\nCinq amis. Cinq vies. D'innombrables espoirs. Patrick\, Shiv\, Rian\, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble\, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui\, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham\, les secrets enfouis refont surface.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIVIW9#showsession?id=emsx094700093082&ps=ticketingcine
+DURATION:PT1H49M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T152000Z
+SUMMARY:Je vois des immeubles tomber comme la foudre (VOST)
+UID:23e5ab8e-6da7-4793-ad2e-09842b2053f5@23e5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Steven Spielberg\n\nUne soucoupe volante atterrit en pleine nuit près de Los Angeles. Quelques extraterrestres\, envoyés sur Terre en mission d’exploration botanique\, sortent de l’engin\, mais un des leurs s’aventure au-delà de la clairière où se trouve la navette. Celui-ci se dirige alors vers la ville. C’est sa première découverte de la civilisation humaine. Bientôt traquée par des militaires et abandonnée par les siens\, cette petite créature apeurée se nommant E.T. se réfugie dans une résidence de banlieue. Elliot\, un garçon de dix ans\, le découvre et lui construit un abri dans son armoire. Rapprochés par un échange télépathique\, les deux êtres ne tardent pas à devenir amis. Aidé par sa sœur Gertie et son frère aîné Michael\, Elliot va alors tenter de garder la présence d'E.T. secrète.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRVQ8D6#showsession?id=emsx094700093538&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T153000Z
+SUMMARY:E.T. l'Extra-Terrestre (VOST)
+UID:6a5d81db-9279-4cad-853b-518fe303cf1b@6a5d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Clio Barnard\n\nCinq amis. Cinq vies. D'innombrables espoirs. Patrick\, Shiv\, Rian\, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble\, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui\, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham\, les secrets enfouis refont surface.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRIVIW9#showsession?id=emsx094700093306&ps=ticketingcine
+DURATION:PT1H49M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T095000Z
+SUMMARY:Je vois des immeubles tomber comme la foudre (VOST)
+UID:44e99bc4-77c3-450d-b096-24db5c8f0acd@44e9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Kai Stänicke\n\nAprès 14 ans\, Hein revient dans son village insulaire\, mais la communauté ne le reconnaît pas et exige un procès pour prouver son identité.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRF00CW#showsession?id=emsx094700092960&ps=ticketingcine
+DURATION:PT2H7M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T171500Z
+SUMMARY:Le Procès (VOST)
+UID:0f205eb0-f3f9-4f95-be7c-f025ae9e80be@0f20.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700093311&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T154500Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:c2316df3-ab00-4fc1-8874-d0dc78df84f0@c231.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700093626&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T115000Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:cb3c3b3b-176d-4983-a0b6-45a29291b7a6@cb3c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Netia Jones\n\nPoussés par un pari\, deux jeunes hommes fomentent un plan pour tester la fidélité de leurs amantes. S’ensuit un jeu malsain de séduction et de pouvoir\, les quatre amants plongeant dans un monde étourdissant à la réalité changeante\, où la vérité vacille de plus en plus. Così fan tutte n’a pas perdu de son mordant depuis ses premières représentations scandaleuses en 1790. Pour ses débuts dans la salle principale\, Netia Jones\, directrice associée du Royal Opera\, réimagine la comédie de mœurs de Mozart et lui porte un regard contemporain acéré\, où les ruses de la romance du 18e siècle rencontrent des stratagèmes high-techs profondément satiriques. Pour endosser les rôles des amants\, on retrouve une distribution à la jeunesse enthousiasmante menée par Louise Alder\, Simone McIntosh\, Mingjie Lei et Huw Montague Rendall\, avec Gerald Finley dans le rôle du manipulateur Don Alfonso et Emily Pogorelc dans le rôle de Despina. À la baguette\, le chef d’orchestre Thomas Hengelbrock\, qui met en valeur les mélodies exquises qui sous-tendent les thèmes provocateurs et résolument modernes au cœur de cet opéra.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRI5WXV#showsession?id=emsx094700092730&ps=ticketingcine
+DURATION:PT3H30M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20270403T130000Z
+SUMMARY:Così fan tutte (The Royal Opera) (VOST)
+UID:ebece5d9-acf4-457a-9fbe-ecbf3ca49d0c@ebec.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Jay Duplass\n\nLa veille de Noël\, Cliff\, humoriste qui se relève doucement d’une grosse dépression\, se casse une dent. Il se rend chez Didi\, dentiste de garde et fraîchement divorcée. Par un concours de circonstances\, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants\, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRNMJ5S#showsession?id=emsx094700092959&ps=ticketingcine
+DURATION:PT1H40M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T151500Z
+SUMMARY:The Baltimorons - Noël à Baltimore (VOST)
+UID:3ab889e8-af01-485f-bd56-ab1f30ba7c4b@3ab8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700093310&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261227T194500Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:794468a7-3255-4cea-a013-22af9112f0fd@7944.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Aurélie Raphaël\n\nLa vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel\, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël\, tout devient encore plus palpitant ! Avec Ernest et Célestine\, Noël est une célébration pleine de poésie\, de douceur et de tendresse !\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRTS47I#showsession?id=emsx094700093087&ps=ticketingcine
+DURATION:PT1H11M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T135000Z
+SUMMARY:Le Noël d'Ernest et Célestine (VOST)
+UID:9d7d47ad-eb35-4c35-995b-fad3d33828c5@9d7d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Paweł Pawlikowski\n\nEn 1949\, Thomas Mann\, lauréat du prix Nobel de littérature\, retourne pour la première fois en Allemagne depuis la fin de la guerre\, accompagné de sa fille Erika\, actrice\, écrivain et pilote de rallye. Au volant d'une Buick noire\, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui\, seize ans plus tôt\, lors de la prise de pouvoir du parti nazi. De Francfort\, sous domination américaine\, jusqu’à Weimar\, contrôlée par les Soviétiques\, père et fille traversent une Allemagne en ruines\, coupée en deux par la guerre froide.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR6X5OY#showsession?id=emsx094700093329&ps=ticketingcine
+DURATION:PT1H22M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261229T180000Z
+SUMMARY:Fatherland (VOST)
+UID:a99f50b2-3b97-469d-a2eb-2575f4f4cb94@a99f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Sophie Heldman\n\nÉdimbourg\, 1810. Deux enseignantes voient leur vie basculer lorsqu'une de leurs élèves les accuse d'entretenir une liaison amoureuse.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRV80WP#showsession?id=emsx094700093080&ps=ticketingcine
+DURATION:PT1H54M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T122000Z
+SUMMARY:The Education Of Jane Cumming (VOST)
+UID:3d54c40a-5d29-49ab-b279-24ae6f1fa36e@3d54.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Oliver Mears\n\nFloria Tosca et Mario Cavaradossi vivent l'un pour l'autre et pour leur art. Mais quand Cavaradossi aide un prisonnier évadé\, les amants s'attirent un ennemi mortel en la personne du Baron Scarpia\, le chef de la police. À la merci des désirs dépravés de Scarpia\, Tosca est forcée de passer un marché répugnant : coucher avec l'homme qu'elle déteste\, afin de sauver celui qu'elle aime. Peut-elle trouver une échappatoire ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRMQZBU#showsession?id=emsx094700092732&ps=ticketingcine
+DURATION:PT3H15M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20270619T130000Z
+SUMMARY:Tosca (The Royal Opera) (VOST)
+UID:b5c5c98a-8132-45d8-a38d-b1158580d7ba@b5c5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE B\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700093321&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE B)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T150000Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:3a995352-2d6c-41c1-aa6e-143d57efdbe2@3a99.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Marius Petipa\n\n\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHMGIH#showsession?id=emsx094700092731&ps=ticketingcine
+DURATION:PT3H25M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20270605T130000Z
+SUMMARY:Le Lac des cygnes (The Royal Ballet) (VOST)
+UID:52447176-ec64-434e-8573-258b80aea742@5244.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE A\n\nRéalisateur : Peter Wright\n\nCasse-Noisette est depuis longtemps l'une des manières les plus agréables de découvrir l'univers enchanté du ballet.\n\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRJQACV#showsession?id=emsx094700092729&ps=ticketingcine
+DURATION:PT2H20M
+LOCATION:ABC (SALLE A)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20270102T140000Z
+SUMMARY:Casse-Noisette (Royal Opera House) (VOST)
+UID:f2a7a620-b57a-499e-8ffb-18c5f879fa59@f2a7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Nicolas Pariser\n\nSur le point de se séparer de sa compagne avec qui il vit à Nancy\, Léo\, 49 ans\, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie\, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé\, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit\, respectueux\, aimant ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRHVBEV#showsession?id=emsx094700093322&ps=ticketingcine
+DURATION:PT1H47M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261228T174500Z
+SUMMARY:Un peu avant minuit (VOST)
+UID:90583e70-e20a-4558-98e1-3464d58f046e@9058.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Christophe Honoré\n\nLa fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces\, il a été banni de la famille. Les frères et les sœurs eux sont tous là\, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux\, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FR97CUT#showsession?id=emsx094700093625&ps=ticketingcine
+DURATION:PT1H55M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T114000Z
+SUMMARY:Mariage au goût d'orange (VOST)
+UID:bf21ed7f-2d29-4d5c-9930-d17436fe9594@bf21.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:SALLE C\n\nRéalisateur : Jay Duplass\n\nLa veille de Noël\, Cliff\, humoriste qui se relève doucement d’une grosse dépression\, se casse une dent. Il se rend chez Didi\, dentiste de garde et fraîchement divorcée. Par un concours de circonstances\, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants\, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.\n\nRéservervation : https://www.ticketingcine.com/EMS0947/FRNMJ5S#showsession?id=emsx094700092953&ps=ticketingcine
+DURATION:PT1H40M
+LOCATION:ABC (SALLE C)\, 13 rue Saint-Bernard\, 31000 Toulouse
+DTSTART:20261226T153000Z
+SUMMARY:The Baltimorons - Noël à Baltimore (VOST)
+UID:66462327-bb2d-4dba-9e32-daf3d4fef780@6646.org
+END:VEVENT
+END:VCALENDAR
